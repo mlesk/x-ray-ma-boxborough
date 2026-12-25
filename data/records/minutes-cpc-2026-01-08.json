@@ -1,0 +1,24 @@
+{
+ "date": "2026-01-08",
+ "source": "minutes-cpc-2026-01-08",
+ "decisions": [
+  {
+   "id": "d-2026-01-08-cpa",
+   "date": "2026-01-08",
+   "body": "cpc",
+   "title": "Recommend the 2026 Community Preservation projects",
+   "plain": "The largest were $300,000 for the Flerra playground, $144,000 for the Town Hall roof and $69,000 to help renters.",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "recommended",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "minutes-cpc-2026-01-08",
+     "quote": "inclusion of the article on May 2026 town meeting warrant for $300,000",
+     "page": 3
+    }
+   ]
+  }
+ ]
+}

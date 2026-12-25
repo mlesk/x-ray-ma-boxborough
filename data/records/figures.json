@@ -1,0 +1,3956 @@
+{
+ "date": "2026-12-25",
+ "source": "figures",
+ "series": [
+  {
+   "id": "s-budget-total",
+   "name": "Whole town, actual spending",
+   "topic": "budget",
+   "unit": "money",
+   "plain": "What the town's general fund really spent each year, as the town reported it to the state. Not adjusted for inflation. Years are fiscal years, which end on June 30.",
+   "chart": "columns",
+   "total": true,
+   "points": [
+    {
+     "year": "2002",
+     "value": 13605415,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2003",
+     "value": 14507791,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2004",
+     "value": 14694100,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2005",
+     "value": 15849714,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2006",
+     "value": 16725784,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2007",
+     "value": 17913460,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2008",
+     "value": 18803294,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2009",
+     "value": 18544307,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 18581638,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2011",
+     "value": 19535129,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 19664619,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 19339577,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 19818833,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 18105618,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 19008686,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 19648682,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 20088194,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 19892765,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 20617921,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 21267477,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 22822803,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 24525919,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 25426380,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 28210142,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2026",
+     "value": 28794087,
+     "sources": [
+      "state-schedule-a"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "state-schedule-a"
+    }
+   ]
+  },
+  {
+   "id": "s-budget-schools",
+   "name": "Schools",
+   "topic": "budget",
+   "unit": "money",
+   "plain": "Mostly the town's payment to the Acton-Boxborough district. Until 2014 the town also ran the Blanchard school itself, and health insurance and pensions for its staff were under shared costs.",
+   "chart": "columns",
+   "group": true,
+   "also": "schools",
+   "title": "What the town spent on schools",
+   "points": [
+    {
+     "year": "2002",
+     "value": 7826542,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2003",
+     "value": 8573762,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2004",
+     "value": 8924730,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2005",
+     "value": 9792970,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2006",
+     "value": 10534567,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2007",
+     "value": 11123035,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2008",
+     "value": 11449844,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2009",
+     "value": 11267236,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 11234470,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2011",
+     "value": 11694561,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 11881493,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 11444856,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 11906970,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 10801570,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 11285580,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 11700640,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 11803682,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 11594433,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 11835502,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 12401189,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 12964070,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 13398094,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 14110784,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 16115213,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2026",
+     "value": 16941513,
+     "sources": [
+      "state-schedule-a"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "state-schedule-a"
+    }
+   ]
+  },
+  {
+   "id": "s-budget-safety",
+   "name": "Police and fire",
+   "topic": "budget",
+   "unit": "money",
+   "plain": "Police, fire, ambulance, dispatch and building inspection together. The state report does not split them.",
+   "chart": "columns",
+   "group": true,
+   "also": "police",
+   "title": "Police and fire together, actual spending",
+   "points": [
+    {
+     "year": "2002",
+     "value": 1647002,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2003",
+     "value": 1535856,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2004",
+     "value": 1507357,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2005",
+     "value": 1644156,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2006",
+     "value": 1784729,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2007",
+     "value": 1879351,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2008",
+     "value": 2052659,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2009",
+     "value": 2115299,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 2090704,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2011",
+     "value": 2290420,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 2233197,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 2276843,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 2428339,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 2428896,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 2521152,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 2505977,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 2580369,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 2692859,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 2895195,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 3032762,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 3227710,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 3578190,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 3551600,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 3609098,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2026",
+     "value": 3450315,
+     "sources": [
+      "state-schedule-a"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "state-schedule-a"
+    }
+   ]
+  },
+  {
+   "id": "s-budget-works",
+   "name": "Public works",
+   "topic": "budget",
+   "unit": "money",
+   "plain": "Roads, snow, the transfer station and town grounds.",
+   "chart": "columns",
+   "group": true,
+   "points": [
+    {
+     "year": "2002",
+     "value": 713782,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2003",
+     "value": 702394,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2004",
+     "value": 657000,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2005",
+     "value": 789886,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2006",
+     "value": 727902,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2007",
+     "value": 768556,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2008",
+     "value": 977642,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2009",
+     "value": 895085,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 867718,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2011",
+     "value": 937877,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 908376,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 1011800,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 1197200,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 1092938,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 974820,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 1117698,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 1000908,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 1016735,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 1090350,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 1109721,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 1187994,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 1187151,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 1300600,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 1453802,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2026",
+     "value": 1633018,
+     "sources": [
+      "state-schedule-a"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "state-schedule-a"
+    }
+   ]
+  },
+  {
+   "id": "s-budget-shared",
+   "name": "Insurance, pensions and other shared costs",
+   "topic": "budget",
+   "unit": "money",
+   "plain": "Health insurance, pensions, unemployment and property insurance for town employees.",
+   "chart": "columns",
+   "group": true,
+   "points": [
+    {
+     "year": "2002",
+     "value": 924012,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2003",
+     "value": 1077453,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2004",
+     "value": 1233447,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2005",
+     "value": 1365080,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2006",
+     "value": 1413537,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2007",
+     "value": 1529061,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2008",
+     "value": 1702549,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2009",
+     "value": 1692791,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 1878612,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2011",
+     "value": 1938647,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 2055697,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 2002067,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 1785428,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 1358008,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "note": "The Blanchard school joined the regional district in 2014, and its staff's insurance and pensions went with it."
+    },
+    {
+     "year": "2016",
+     "value": 1418202,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 1541393,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 1689117,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 1830425,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 1941519,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 1973771,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 2138305,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 2324714,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 2465047,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 2705744,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2026",
+     "value": 2876773,
+     "sources": [
+      "state-schedule-a"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "state-schedule-a"
+    }
+   ]
+  },
+  {
+   "id": "s-budget-debt",
+   "name": "Debt payments",
+   "topic": "budget",
+   "unit": "money",
+   "plain": "Principal and interest on borrowing.",
+   "chart": "columns",
+   "group": true,
+   "points": [
+    {
+     "year": "2002",
+     "value": 1284789,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2003",
+     "value": 1422982,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2004",
+     "value": 1349232,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2005",
+     "value": 1062105,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2006",
+     "value": 1101321,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2007",
+     "value": 1374696,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2008",
+     "value": 1406412,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2009",
+     "value": 1331568,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 1303612,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2011",
+     "value": 1407309,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 1357368,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 1233546,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 931777,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 902883,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 1173438,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 1167515,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 1266414,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 1135061,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 1080798,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 915039,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 1094492,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 1310391,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 1256134,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 1028492,
+     "sources": [
+      "state-schedule-a"
+     ]
+    },
+    {
+     "year": "2026",
+     "value": 905685,
+     "sources": [
+      "state-schedule-a"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "state-schedule-a"
+    }
+   ]
+  },
+  {
+   "id": "s-budget-people",
+   "name": "Library, recreation, health and human services",
+   "topic": "budget",
+   "unit": "money",
+   "plain": "Not adjusted for inflation.",
+   "chart": "columns",
+   "group": true,
+   "points": [
+    {
+     "year": "2002",
+     "value": 224003,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2003",
+     "value": 237857,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2004",
+     "value": 207932,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2005",
+     "value": 250451,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2006",
+     "value": 298997,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2007",
+     "value": 359888,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2008",
+     "value": 393027,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2009",
+     "value": 418290,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2010",
+     "value": 417263,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2011",
+     "value": 425929,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2012",
+     "value": 445837,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2013",
+     "value": 466408,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2014",
+     "value": 450173,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2015",
+     "value": 498346,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2016",
+     "value": 548688,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2017",
+     "value": 536726,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2018",
+     "value": 569422,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2019",
+     "value": 537628,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2020",
+     "value": 568113,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2021",
+     "value": 533071,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2022",
+     "value": 651609,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2023",
+     "value": 873578,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2024",
+     "value": 683782,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2025",
+     "value": 769150,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2026",
+     "value": 821404,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    }
+   ],
+   "sources": [
+    {
+     "id": "state-schedule-a"
+    }
+   ]
+  },
+  {
+   "id": "s-budget-other",
+   "name": "Everything else",
+   "topic": "budget",
+   "unit": "money",
+   "plain": "Town offices, state charges and smaller lines.",
+   "chart": "columns",
+   "group": true,
+   "points": [
+    {
+     "year": "2002",
+     "value": 985285,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2003",
+     "value": 957487,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2004",
+     "value": 814402,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2005",
+     "value": 945066,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2006",
+     "value": 864731,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2007",
+     "value": 878873,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2008",
+     "value": 821161,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2009",
+     "value": 824038,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2010",
+     "value": 789259,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2011",
+     "value": 840386,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2012",
+     "value": 782651,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2013",
+     "value": 904057,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2014",
+     "value": 1118946,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2015",
+     "value": 1022977,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2016",
+     "value": 1086806,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2017",
+     "value": 1078733,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2018",
+     "value": 1178282,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2019",
+     "value": 1085624,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2020",
+     "value": 1206444,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2021",
+     "value": 1301924,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2022",
+     "value": 1558623,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2023",
+     "value": 1853801,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2024",
+     "value": 2058433,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2025",
+     "value": 2528643,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    },
+    {
+     "year": "2026",
+     "value": 2165379,
+     "sources": [
+      "state-schedule-a"
+     ],
+     "derived": true
+    }
+   ],
+   "sources": [
+    {
+     "id": "state-schedule-a"
+    }
+   ]
+  },
+  {
+   "id": "s-school-cost",
+   "name": "Acton-Boxborough",
+   "topic": "schools",
+   "unit": "money",
+   "plain": "Everything spent on public school students from all sources, health insurance and pensions included, divided by the number of students in the two-town district. The state counts it the same way everywhere.",
+   "title": "Cost per student",
+   "chart": "line",
+   "breaks": true,
+   "with": "s-school-cost-state",
+   "note": "The year shown is the one the school year ends in.",
+   "points": [
+    {
+     "year": "2009",
+     "value": 12733,
+     "sources": [
+      "state-school-cost"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 13110,
+     "sources": [
+      "state-school-cost"
+     ]
+    },
+    {
+     "year": "2011",
+     "value": 13182,
+     "sources": [
+      "state-school-cost"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 13697,
+     "sources": [
+      "state-school-cost"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 13962,
+     "sources": [
+      "state-school-cost"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 14937,
+     "sources": [
+      "state-school-cost"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 14016,
+     "sources": [
+      "state-school-cost"
+     ],
+     "note": "First year of the full district, from kindergarten to grade 12. Before this it ran only the junior high and high school.",
+     "mark": "Elementary schools join"
+    },
+    {
+     "year": "2016",
+     "value": 14745,
+     "sources": [
+      "state-school-cost"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 15198,
+     "sources": [
+      "state-school-cost"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 15698,
+     "sources": [
+      "state-school-cost"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 16428,
+     "sources": [
+      "state-school-cost"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 17298,
+     "sources": [
+      "state-school-cost"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 18915,
+     "sources": [
+      "state-school-cost"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 19315,
+     "sources": [
+      "state-school-cost"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 20699,
+     "sources": [
+      "state-school-cost"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 22300,
+     "sources": [
+      "state-school-cost"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 22749,
+     "sources": [
+      "state-school-cost"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "state-school-cost"
+    }
+   ]
+  },
+  {
+   "id": "s-school-cost-state",
+   "name": "Massachusetts average",
+   "topic": "schools",
+   "unit": "money",
+   "plain": "All public school spending in the state divided by all students.",
+   "title": "Cost per student, state average",
+   "chart": "line",
+   "hidden": true,
+   "derived": true,
+   "how": "Total spending of all districts divided by their total number of students, from the state's data file.",
+   "points": [
+    {
+     "year": "2009",
+     "value": 13048,
+     "sources": [
+      "state-school-totals"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 13092,
+     "sources": [
+      "state-school-totals"
+     ]
+    },
+    {
+     "year": "2011",
+     "value": 13399,
+     "sources": [
+      "state-school-totals"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 13671,
+     "sources": [
+      "state-school-totals"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 14069,
+     "sources": [
+      "state-school-totals"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 14569,
+     "sources": [
+      "state-school-totals"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 14987,
+     "sources": [
+      "state-school-totals"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 15491,
+     "sources": [
+      "state-school-totals"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 15928,
+     "sources": [
+      "state-school-totals"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 16517,
+     "sources": [
+      "state-school-totals"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 17153,
+     "sources": [
+      "state-school-totals"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 17582,
+     "sources": [
+      "state-school-totals"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 19131,
+     "sources": [
+      "state-school-totals"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 20297,
+     "sources": [
+      "state-school-totals"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 21900,
+     "sources": [
+      "state-school-totals"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 23181,
+     "sources": [
+      "state-school-totals"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 24352,
+     "sources": [
+      "state-school-totals"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "state-school-totals"
+    }
+   ]
+  },
+  {
+   "id": "s-school-cost-old",
+   "name": "Boxborough's own school",
+   "topic": "schools",
+   "unit": "money",
+   "plain": "The Blanchard school, when the town still ran it. It has been part of the regional district since July 2014.",
+   "title": "Cost per student at Blanchard, before it joined the district",
+   "chart": "columns",
+   "points": [
+    {
+     "year": "2009",
+     "value": 12927,
+     "sources": [
+      "state-school-cost-old"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 14366,
+     "sources": [
+      "state-school-cost-old"
+     ]
+    },
+    {
+     "year": "2011",
+     "value": 14222,
+     "sources": [
+      "state-school-cost-old"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 15527,
+     "sources": [
+      "state-school-cost-old"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 18057,
+     "sources": [
+      "state-school-cost-old"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 16721,
+     "sources": [
+      "state-school-cost-old"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "state-school-cost-old"
+    }
+   ]
+  },
+  {
+   "id": "s-school-bill",
+   "name": "What Boxborough pays the district",
+   "topic": "schools",
+   "unit": "money",
+   "plain": "The town's yearly share of the Acton-Boxborough district's cost, as budgeted at Town Meeting. It is 57% of the town budget for fiscal 2027.",
+   "chart": "columns",
+   "note": "Fiscal 2027 runs from July 2026 to June 2027.",
+   "points": [
+    {
+     "year": "2015",
+     "value": 10594577,
+     "sources": [
+      "budget-2015-05-15"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 11120240,
+     "sources": [
+      "budget-2015-05-15"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 11503148,
+     "sources": [
+      "budget-2016-05-15"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 11593781,
+     "sources": [
+      "budget-2017-05-15"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 11351355,
+     "sources": [
+      "budget-2018-05-15"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 11522285,
+     "sources": [
+      "budget-2021-05-15"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 12123120,
+     "sources": [
+      "budget-2021-05-15"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 12676080,
+     "sources": [
+      "budget-2022-05-15"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 13257674,
+     "sources": [
+      "budget-2022-05-15"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 13944299,
+     "sources": [
+      "budget-2024-05-15"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 15960274,
+     "sources": [
+      "budget-2024-05-15"
+     ],
+     "note": "Up 14.5% in one year."
+    },
+    {
+     "year": "2026",
+     "value": 16824370,
+     "sources": [
+      "atm-2026-minutes"
+     ],
+     "note": "Lowered by about $26,000 in June 2025, after more state money came in."
+    },
+    {
+     "year": "2027",
+     "value": 17734103,
+     "sources": [
+      "atm-2026-minutes"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "budget-2024-05-15"
+    },
+    {
+     "id": "atm-2026-minutes"
+    }
+   ]
+  },
+  {
+   "id": "s-school-students",
+   "name": "Students in the district",
+   "topic": "schools",
+   "unit": "count",
+   "plain": "Students from Acton and Boxborough together, averaged over the year, including about 110 taught elsewhere.",
+   "chart": "columns",
+   "points": [
+    {
+     "year": "2015",
+     "value": 5789.7,
+     "sources": [
+      "state-school-cost"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 5746.3,
+     "sources": [
+      "state-school-cost"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 5747.5,
+     "sources": [
+      "state-school-cost"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 5761.7,
+     "sources": [
+      "state-school-cost"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 5710.8,
+     "sources": [
+      "state-school-cost"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 5566.4,
+     "sources": [
+      "state-school-cost"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 5344.9,
+     "sources": [
+      "state-school-cost"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 5371.2,
+     "sources": [
+      "state-school-cost"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 5302.1,
+     "sources": [
+      "state-school-cost"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 5256.5,
+     "sources": [
+      "state-school-cost"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 5201.9,
+     "sources": [
+      "state-school-cost"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "state-school-cost"
+    }
+   ]
+  },
+  {
+   "id": "s-police-budget",
+   "name": "Police budget",
+   "topic": "police",
+   "unit": "money",
+   "plain": "The police department alone. Dispatch, pensions and health insurance are not in it. From the budget tables printed in Town Meeting warrants; two years without one show actual spending.",
+   "chart": "columns",
+   "points": [
+    {
+     "year": "2000",
+     "value": 583089,
+     "sources": [
+      "budget-2000-05-15"
+     ]
+    },
+    {
+     "year": "2001",
+     "value": 720145,
+     "sources": [
+      "budget-2000-05-15"
+     ],
+     "note": "Mostly pay. The warrant does not say more here."
+    },
+    {
+     "year": "2002",
+     "value": 794848,
+     "sources": [
+      "budget-2003-05-15"
+     ]
+    },
+    {
+     "year": "2003",
+     "value": 777137,
+     "sources": [
+      "budget-2003-05-15"
+     ]
+    },
+    {
+     "year": "2004",
+     "value": 777112,
+     "sources": [
+      "budget-2005-05-15"
+     ]
+    },
+    {
+     "year": "2005",
+     "value": 808841,
+     "sources": [
+      "budget-2005-05-15"
+     ]
+    },
+    {
+     "year": "2006",
+     "value": 851473,
+     "sources": [
+      "budget-2006-05-15"
+     ]
+    },
+    {
+     "year": "2007",
+     "value": 973151,
+     "sources": [
+      "budget-2007-05-15"
+     ]
+    },
+    {
+     "year": "2008",
+     "value": 1026932,
+     "sources": [
+      "budget-2009-05-15"
+     ],
+     "note": "Actual spending."
+    },
+    {
+     "year": "2009",
+     "value": 1077925,
+     "sources": [
+      "budget-2009-05-15"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 1060246,
+     "sources": [
+      "budget-2010-05-15"
+     ]
+    },
+    {
+     "year": "2011",
+     "value": 1050844,
+     "sources": [
+      "budget-2010-05-15"
+     ],
+     "note": "As amended at Town Meeting.",
+     "derived": true
+    },
+    {
+     "year": "2012",
+     "value": 1080474,
+     "sources": [
+      "budget-2013-05-15"
+     ],
+     "note": "Actual spending."
+    },
+    {
+     "year": "2013",
+     "value": 1075500,
+     "sources": [
+      "budget-2013-05-15"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 1093188,
+     "sources": [
+      "budget-2014-05-15"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 1145490,
+     "sources": [
+      "budget-2015-05-15"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 1157942,
+     "sources": [
+      "budget-2016-05-15"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 1208073,
+     "sources": [
+      "budget-2017-05-15"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 1237422,
+     "sources": [
+      "budget-2018-05-15"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 1307423,
+     "sources": [
+      "budget-2018-05-15"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 1400600,
+     "sources": [
+      "budget-2021-05-15"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 1552225,
+     "sources": [
+      "budget-2021-05-15"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 1505074,
+     "sources": [
+      "budget-2022-05-15"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 1587858,
+     "sources": [
+      "budget-fy25"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 1611690,
+     "sources": [
+      "budget-fy25"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 1738723,
+     "sources": [
+      "budget-fy25"
+     ]
+    },
+    {
+     "year": "2026",
+     "value": 1832908,
+     "sources": [
+      "atm-2026-minutes"
+     ]
+    },
+    {
+     "year": "2027",
+     "value": 1885753,
+     "sources": [
+      "atm-2026-minutes"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "budget-fy25"
+    },
+    {
+     "id": "atm-2026-minutes"
+    }
+   ]
+  },
+  {
+   "id": "s-tax-rate",
+   "name": "Tax rate",
+   "topic": "taxes",
+   "unit": "rate",
+   "plain": "Dollars of tax for each $1,000 of assessed value. Homes and businesses pay the same rate here. When values climb faster than the budget, the rate falls, but the bill still goes up.",
+   "chart": "line",
+   "points": [
+    {
+     "year": "1998",
+     "value": 18.5,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "1999",
+     "value": 17.66,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2000",
+     "value": 16.88,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2001",
+     "value": 15.5,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2002",
+     "value": 15.47,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2003",
+     "value": 12.78,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2004",
+     "value": 13.32,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2005",
+     "value": 13.1,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2006",
+     "value": 13.24,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2007",
+     "value": 13.87,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2008",
+     "value": 14.14,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2009",
+     "value": 14.84,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 16.53,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2011",
+     "value": 17.38,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 17.87,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 17.69,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 17.69,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 16.65,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 16.36,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 16.81,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 16.44,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 16.42,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 16.72,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 17.17,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 17.42,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 15.52,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 14.99,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 15.14,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2026",
+     "value": 15.39,
+     "sources": [
+      "state-tax-rates"
+     ]
+    },
+    {
+     "year": "2027",
+     "value": 15.72,
+     "sources": [
+      "state-tax-rates"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "state-tax-rates"
+    }
+   ]
+  },
+  {
+   "id": "s-tax-bill",
+   "name": "Average single-family tax bill",
+   "topic": "taxes",
+   "unit": "money",
+   "plain": "The tax on a single-family home of average value. Not adjusted for inflation. The small Community Preservation surcharge is not in it.",
+   "chart": "columns",
+   "points": [
+    {
+     "year": "1988",
+     "value": 2037,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "1989",
+     "value": 2036,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "1990",
+     "value": 2925,
+     "sources": [
+      "state-average-tax-bill"
+     ],
+     "note": "A jump of more than 40% in one year. The state table does not say why."
+    },
+    {
+     "year": "1991",
+     "value": 2810,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "1992",
+     "value": 3073,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "1993",
+     "value": 3294,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "1994",
+     "value": 3838,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "1995",
+     "value": 4124,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "1996",
+     "value": 4494,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "1997",
+     "value": 4604,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "1998",
+     "value": 5044,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "1999",
+     "value": 5017,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2000",
+     "value": 5136,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2001",
+     "value": 5118,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2002",
+     "value": 5612,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2003",
+     "value": 6239,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2004",
+     "value": 6471,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2005",
+     "value": 6660,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2006",
+     "value": 7307,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2007",
+     "value": 7684,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2008",
+     "value": 7998,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2009",
+     "value": 8101,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 8370,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2011",
+     "value": 8815,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 9080,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 9022,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 8938,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 8848,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 8981,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 9464,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 9479,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 9994,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 10179,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 10607,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 11420,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 11868,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 12665,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 13561,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2026",
+     "value": 14372,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2027",
+     "value": 14989,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "state-average-tax-bill"
+    }
+   ]
+  },
+  {
+   "id": "s-home-value",
+   "name": "Average assessed value of a single-family home",
+   "topic": "taxes",
+   "unit": "money",
+   "plain": "What the town's assessors say an average single-family home is worth.",
+   "chart": "line",
+   "points": [
+    {
+     "year": "1988",
+     "value": 249081,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "1989",
+     "value": 248304,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "1990",
+     "value": 252155,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "1991",
+     "value": 246523,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "1992",
+     "value": 223502,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "1993",
+     "value": 225583,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "1994",
+     "value": 227088,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "1995",
+     "value": 234302,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "1996",
+     "value": 239069,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "1997",
+     "value": 270829,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "1998",
+     "value": 272646,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "1999",
+     "value": 284068,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2000",
+     "value": 304260,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2001",
+     "value": 330200,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2002",
+     "value": 362751,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2003",
+     "value": 488223,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2004",
+     "value": 485822,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2005",
+     "value": 508428,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2006",
+     "value": 551921,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2007",
+     "value": 554010,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2008",
+     "value": 565638,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2009",
+     "value": 545872,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 506349,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2011",
+     "value": 507184,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 508136,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 509984,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 505250,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 531407,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 548990,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 563021,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 576554,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 608662,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 608780,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 617781,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 655560,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 764691,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 844900,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 895688,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2026",
+     "value": 933829,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2027",
+     "value": 953517,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "state-average-tax-bill"
+    }
+   ]
+  },
+  {
+   "id": "s-tax-share",
+   "name": "Tax bill next to income per resident",
+   "topic": "taxes",
+   "unit": "percent",
+   "plain": "The average single-family bill as a share of the income of one resident, not one family. Households often have more than one earner, so a family pays a smaller share than this. The state's income figures are also about three years old. Read the direction, not the level.",
+   "chart": "line",
+   "points": [
+    {
+     "year": "2007",
+     "value": 19.39,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2008",
+     "value": 18.05,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2009",
+     "value": 17.83,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2010",
+     "value": 17.05,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2011",
+     "value": 16.47,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2012",
+     "value": 18.3,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 17.98,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 15.62,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 14.81,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 16.67,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 16.88,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 15.67,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 17.43,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 15.86,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 18.44,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 18.43,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 17.92,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 17.21,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 14.61,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2026",
+     "value": 17.17,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    },
+    {
+     "year": "2027",
+     "value": 18.83,
+     "sources": [
+      "state-average-tax-bill"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "state-average-tax-bill"
+    }
+   ]
+  },
+  {
+   "id": "s-home-price",
+   "name": "Single-family homes",
+   "topic": "homes",
+   "unit": "money",
+   "plain": "The middle price of homes sold each year. Half sold for more and half for less. Few homes sell in Boxborough, so one year's middle price can jump around.",
+   "title": "Median sale price",
+   "chart": "line",
+   "with": "s-condo-price",
+   "points": [
+    {
+     "year": "2012",
+     "value": 460000,
+     "sources": [
+      "home-sales-2013"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 488500,
+     "sources": [
+      "home-sales-2013"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 640000,
+     "sources": [
+      "home-sales-2014"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 609000,
+     "sources": [
+      "home-sales-2015"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 615000,
+     "sources": [
+      "home-sales-2016"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 622500,
+     "sources": [
+      "home-sales-2017"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 675000,
+     "sources": [
+      "home-sales-2018"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 750000,
+     "sources": [
+      "home-sales-2019"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 671500,
+     "sources": [
+      "home-sales-2020"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 875000,
+     "sources": [
+      "home-sales-2021"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 975000,
+     "sources": [
+      "home-sales-2022"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 899000,
+     "sources": [
+      "home-sales-2023"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 930000,
+     "sources": [
+      "home-sales-2024"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 953750,
+     "sources": [
+      "home-sales-2025"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "home-sales-2024"
+    },
+    {
+     "id": "home-sales-2025"
+    }
+   ]
+  },
+  {
+   "id": "s-condo-price",
+   "name": "Condominiums",
+   "topic": "homes",
+   "unit": "money",
+   "plain": "The middle price of condominiums sold each year.",
+   "title": "Median sale price, condominiums",
+   "chart": "line",
+   "hidden": true,
+   "points": [
+    {
+     "year": "2012",
+     "value": 78250,
+     "sources": [
+      "home-sales-2013"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 96250,
+     "sources": [
+      "home-sales-2013"
+     ]
+    },
+    {
+     "year": "2014",
+     "value": 103000,
+     "sources": [
+      "home-sales-2014"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 101000,
+     "sources": [
+      "home-sales-2015"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 121500,
+     "sources": [
+      "home-sales-2016"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 118750,
+     "sources": [
+      "home-sales-2017"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 132000,
+     "sources": [
+      "home-sales-2018"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 143000,
+     "sources": [
+      "home-sales-2019"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 148500,
+     "sources": [
+      "home-sales-2020"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 175000,
+     "sources": [
+      "home-sales-2021"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 236000,
+     "sources": [
+      "home-sales-2022"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 246000,
+     "sources": [
+      "home-sales-2023"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 210000,
+     "sources": [
+      "home-sales-2024"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 225500,
+     "sources": [
+      "home-sales-2025"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "home-sales-2024"
+    },
+    {
+     "id": "home-sales-2025"
+    }
+   ]
+  },
+  {
+   "id": "s-home-sales",
+   "name": "Homes sold",
+   "topic": "homes",
+   "unit": "count",
+   "plain": "Single-family homes sold each year through the real estate listing service. Private sales are not counted.",
+   "chart": "columns",
+   "points": [
+    {
+     "year": "2012",
+     "value": 27,
+     "sources": [
+      "home-sales-2013"
+     ]
+    },
+    {
+     "year": "2013",
+     "value": 53,
+     "sources": [
+      "home-sales-2013"
+     ],
+     "note": "Nearly twice the year before. The reports do not say why."
+    },
+    {
+     "year": "2014",
+     "value": 35,
+     "sources": [
+      "home-sales-2014"
+     ]
+    },
+    {
+     "year": "2015",
+     "value": 55,
+     "sources": [
+      "home-sales-2015"
+     ]
+    },
+    {
+     "year": "2016",
+     "value": 53,
+     "sources": [
+      "home-sales-2016"
+     ]
+    },
+    {
+     "year": "2017",
+     "value": 56,
+     "sources": [
+      "home-sales-2017"
+     ]
+    },
+    {
+     "year": "2018",
+     "value": 36,
+     "sources": [
+      "home-sales-2018"
+     ]
+    },
+    {
+     "year": "2019",
+     "value": 53,
+     "sources": [
+      "home-sales-2019"
+     ]
+    },
+    {
+     "year": "2020",
+     "value": 50,
+     "sources": [
+      "home-sales-2020"
+     ]
+    },
+    {
+     "year": "2021",
+     "value": 47,
+     "sources": [
+      "home-sales-2021"
+     ]
+    },
+    {
+     "year": "2022",
+     "value": 43,
+     "sources": [
+      "home-sales-2022"
+     ]
+    },
+    {
+     "year": "2023",
+     "value": 37,
+     "sources": [
+      "home-sales-2023"
+     ]
+    },
+    {
+     "year": "2024",
+     "value": 37,
+     "sources": [
+      "home-sales-2024"
+     ]
+    },
+    {
+     "year": "2025",
+     "value": 36,
+     "sources": [
+      "home-sales-2025"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "home-sales-2024"
+    },
+    {
+     "id": "home-sales-2025"
+    }
+   ]
+  },
+  {
+   "id": "s-home-price-ytd",
+   "name": "Median price, January to November",
+   "topic": "homes",
+   "unit": "money",
+   "plain": "This year so far next to the same months last year. 34 homes sold in those months of 2025 and 29 in 2026.",
+   "chart": "columns",
+   "points": [
+    {
+     "year": "2025",
+     "value": 953750,
+     "sources": [
+      "home-sales-2026-11"
+     ]
+    },
+    {
+     "year": "2026",
+     "value": 1130000,
+     "sources": [
+      "home-sales-2026-11"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "home-sales-2026-11"
+    }
+   ]
+  }
+ ],
+ "breakdowns": [
+  {
+   "id": "k-police-2027",
+   "name": "What the police budget pays for",
+   "topic": "police",
+   "year": "2027",
+   "stage": "adopted",
+   "total": 1885753,
+   "compareYear": "2026",
+   "compareLabel": "2026",
+   "compareTotal": 1832908,
+   "plain": "The police department for July 2026 to June 2027, from the town's line-by-line budget. The Finance Committee split 3 to 3 on it over the chief's raise, and Town Meeting passed it. Some parts here add up several lines.",
+   "parts": [
+    {
+     "label": "Patrol officers",
+     "amount": 1065137,
+     "compare": 1030415
+    },
+    {
+     "label": "Chief and lieutenant",
+     "amount": 314232,
+     "compare": 287674,
+     "derived": true
+    },
+    {
+     "label": "Overtime",
+     "amount": 192423,
+     "compare": 208804
+    },
+    {
+     "label": "Office staff",
+     "amount": 70291,
+     "compare": 66519,
+     "derived": true
+    },
+    {
+     "label": "Part-time officers, details and stipends",
+     "amount": 43318,
+     "compare": 44288,
+     "derived": true
+    },
+    {
+     "label": "Police dog: handler pay and costs",
+     "amount": 37894,
+     "compare": 36935,
+     "derived": true
+    },
+    {
+     "label": "Uniforms, training and memberships",
+     "amount": 62381,
+     "compare": 66204,
+     "derived": true
+    },
+    {
+     "label": "Vehicles and equipment",
+     "amount": 74571,
+     "compare": 66982,
+     "derived": true
+    },
+    {
+     "label": "Phones, supplies and everything else",
+     "amount": 25506,
+     "compare": 25087,
+     "derived": true
+    }
+   ],
+   "related": [
+    {
+     "label": "Dispatch",
+     "amount": 84569,
+     "year": "2027",
+     "source": "atm-2026-minutes"
+    },
+    {
+     "label": "Police command vehicle, bought separately",
+     "amount": 64700,
+     "year": "2027",
+     "source": "atm-2026-minutes"
+    }
+   ],
+   "relatedNote": "Health insurance and pensions for police are in the town's shared costs.",
+   "sources": [
+    {
+     "id": "budget-fy27-voted",
+     "page": 23
+    },
+    {
+     "id": "atm-2026-minutes",
+     "page": 24
+    }
+   ]
+  },
+  {
+   "id": "k-student-2025",
+   "name": "What the cost per student pays for",
+   "topic": "schools",
+   "year": "2025",
+   "stage": "actual",
+   "total": 21266,
+   "compareYear": "2015",
+   "compareLabel": "2015",
+   "compareTotal": 12866,
+   "plain": "Acton-Boxborough's spending for each student taught in its own schools, next to 2015, the first year the district ran every grade.",
+   "parts": [
+    {
+     "label": "Classroom teachers",
+     "amount": 7703,
+     "compare": 5171
+    },
+    {
+     "label": "Health insurance, pensions and other shared costs",
+     "amount": 3389,
+     "compare": 1986
+    },
+    {
+     "label": "Buses, food, health, sports and clubs",
+     "amount": 2844,
+     "compare": 1487
+    },
+    {
+     "label": "Aides, therapists and other teaching help",
+     "amount": 2349,
+     "compare": 1097
+    },
+    {
+     "label": "Buildings and upkeep",
+     "amount": 1502,
+     "compare": 873
+    },
+    {
+     "label": "Principals and curriculum leaders",
+     "amount": 1316,
+     "compare": 921
+    },
+    {
+     "label": "Counseling and testing",
+     "amount": 875,
+     "compare": 480
+    },
+    {
+     "label": "District administration",
+     "amount": 662,
+     "compare": 452
+    },
+    {
+     "label": "Books, equipment and technology",
+     "amount": 482,
+     "compare": 299
+    },
+    {
+     "label": "Teacher training",
+     "amount": 144,
+     "compare": 100
+    }
+   ],
+   "sources": [
+    {
+     "id": "state-school-categories"
+    }
+   ]
+  },
+  {
+   "id": "k-town-2027",
+   "name": "Where the town budget goes",
+   "topic": "budget",
+   "year": "2027",
+   "stage": "adopted",
+   "total": 31144981,
+   "compareYear": "2026",
+   "compareLabel": "2026",
+   "compareTotal": 29522971,
+   "plain": "The operating budget Town Meeting adopted on May 19, 2026, for July 2026 to June 2027.",
+   "parts": [
+    {
+     "label": "Acton-Boxborough schools",
+     "amount": 17734103,
+     "compare": 16824370,
+     "derived": true
+    },
+    {
+     "label": "Police, fire and dispatch",
+     "amount": 3652021,
+     "compare": 3504394,
+     "derived": true
+    },
+    {
+     "label": "Health insurance, pensions and other staff costs",
+     "amount": 3544998,
+     "compare": 3268221,
+     "derived": true
+    },
+    {
+     "label": "Town offices",
+     "amount": 2244880,
+     "compare": 2224816,
+     "derived": true
+    },
+    {
+     "label": "Public works and transfer station",
+     "amount": 1531724,
+     "compare": 1493025,
+     "derived": true
+    },
+    {
+     "label": "Debt payments",
+     "amount": 1111921,
+     "compare": 905685,
+     "derived": true
+    },
+    {
+     "label": "Library and recreation",
+     "amount": 533374,
+     "compare": 526427,
+     "derived": true
+    },
+    {
+     "label": "Health, seniors and veterans",
+     "amount": 308495,
+     "compare": 256228,
+     "derived": true
+    },
+    {
+     "label": "Vocational school",
+     "amount": 156051,
+     "compare": 213577,
+     "derived": true
+    },
+    {
+     "label": "Reserve fund",
+     "amount": 187000,
+     "compare": 175000,
+     "derived": true
+    },
+    {
+     "label": "Property and liability insurance",
+     "amount": 140414,
+     "compare": 131228,
+     "derived": true
+    }
+   ],
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "page": 22
+    }
+   ]
+  }
+ ]
+}

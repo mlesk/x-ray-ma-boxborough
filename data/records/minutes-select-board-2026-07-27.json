@@ -1,0 +1,32 @@
+{
+ "date": "2026-07-27",
+ "source": "minutes-select-board-2026-07-27",
+ "decisions": [
+  {
+   "id": "d-2026-07-27-deed",
+   "date": "2026-07-27",
+   "body": "select-board",
+   "title": "Accept the deed for 984 Massachusetts Avenue",
+   "plain": "The town finished buying the land a few days later.",
+   "kind": "contract",
+   "topic": "fire station",
+   "outcome": "passed",
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-select-board-2026-07-27",
+     "quote": "Chair Stemple moved to accept the deed for 984 Massachusetts Avenue, as presented. Seconded by Member Anderson. Vote: Approved 4-0-0",
+     "page": 1
+    },
+    {
+     "id": "page-select-board-2026-08-03"
+    }
+   ],
+   "tally": {
+    "yes": 4,
+    "no": 0
+   },
+   "project": "p-firehouse"
+  }
+ ]
+}

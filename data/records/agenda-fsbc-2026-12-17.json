@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-17",
+ "source": "agenda-fsbc-2026-12-17",
+ "meetings": [
+  {
+   "id": "m-fire-station-committee-2027-01-14",
+   "body": "fire-station-committee",
+   "date": "2027-01-14",
+   "status": "upcoming",
+   "items": [
+    "Fire station design and cost"
+   ],
+   "sources": [
+    {
+     "id": "agenda-fsbc-2026-12-17"
+    }
+   ],
+   "time": "7:00 pm",
+   "place": "Town Hall, 29 Middle Road, and online"
+  },
+  {
+   "id": "m-zoning-board-2027-01-19",
+   "body": "zoning-board",
+   "date": "2027-01-19",
+   "status": "upcoming",
+   "items": [
+    "Hearing on the fire station tower, which is taller than zoning allows"
+   ],
+   "sources": [
+    {
+     "id": "agenda-fsbc-2026-12-17"
+    }
+   ],
+   "place": "Town Hall, 29 Middle Road, and online"
+  }
+ ]
+}

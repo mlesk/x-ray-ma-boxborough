@@ -1,0 +1,69 @@
+{
+ "date": "2025-04-28",
+ "source": "minutes-select-board-2025-04-28",
+ "people": [
+  {
+   "id": "d-mckiernan",
+   "name": "David McKiernan",
+   "seats": [
+    {
+     "body": "select-board",
+     "role": "Member until May 2025",
+     "until": "2025"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-select-board-2025-04-28"
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "id": "d-2025-04-28-stow",
+   "date": "2025-04-28",
+   "body": "select-board",
+   "title": "Accept 72 Stow Road as the fire station site",
+   "plain": "Town Meeting later refused to pay for the design there.",
+   "kind": "other",
+   "topic": "fire station",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "sources": [
+    {
+     "id": "minutes-select-board-2025-04-28",
+     "quote": "Approved: 4-1-0 with Member Fowlks against",
+     "page": 3
+    }
+   ],
+   "tally": {
+    "yes": 4,
+    "no": 1
+   },
+   "votes": [
+    {
+     "person": "k-hilberg",
+     "vote": "yes"
+    },
+    {
+     "person": "r-stemple",
+     "vote": "yes"
+    },
+    {
+     "person": "w-fowlks",
+     "vote": "no"
+    },
+    {
+     "person": "p-sundaram",
+     "vote": "yes"
+    },
+    {
+     "person": "d-mckiernan",
+     "vote": "yes"
+    }
+   ],
+   "project": "p-firehouse"
+  }
+ ]
+}

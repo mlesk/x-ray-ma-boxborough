@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-14",
+ "source": "page-2026-12-14",
+ "projects": [
+  {
+   "id": "p-495",
+   "name": "Route 111 bridge over I-495",
+   "kind": "road",
+   "status": "under construction",
+   "plain": "A state project to replace the bridge. It now has its final four lanes, with some lane closures until December 24.",
+   "address": "Massachusetts Avenue at I-495",
+   "sources": [
+    {
+     "id": "page-2026-12-14",
+     "quote": "The bridge is now in its final four-lane configuration",
+     "page": 1
+    }
+   ]
+  }
+ ]
+}

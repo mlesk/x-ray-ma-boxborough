@@ -1,0 +1,325 @@
+{
+ "date": "2026-12-28",
+ "source": "agenda-select-board-2026-12-28",
+ "bodies": [
+  {
+   "id": "town-meeting",
+   "name": "Town Meeting",
+   "kind": "elected",
+   "power": "final",
+   "role": "The town's legislature. Any registered voter can come, speak and vote. It has the last word on the budget, borrowing, town bylaws and zoning.",
+   "decides": [
+    "budget",
+    "borrowing",
+    "bylaws",
+    "zoning rules"
+   ],
+   "sources": [
+    {
+     "id": "ftm-2026-minutes",
+     "quote": "A total of 308 registered voters checked in",
+     "page": 4
+    }
+   ],
+   "meets": "In May, and usually again in the fall, 7 pm, at the Blanchard school"
+  },
+  {
+   "id": "voters",
+   "name": "Town voters at the polls",
+   "kind": "elected",
+   "power": "final",
+   "role": "Voters elect the boards, and decide by ballot whether a big purchase may raise taxes above the usual state limit.",
+   "decides": [
+    "elections",
+    "debt outside the tax limit"
+   ],
+   "sources": [
+    {
+     "id": "page-voters-2026-12-22"
+    }
+   ],
+   "meets": "Town election in spring, plus special elections"
+  },
+  {
+   "id": "select-board",
+   "name": "Select Board",
+   "kind": "elected",
+   "power": "final",
+   "role": "Five members run the town between Town Meetings: contracts, licenses, appointments and the yearly tax rate split. It also advises Town Meeting on each article.",
+   "decides": [
+    "contracts",
+    "licenses",
+    "appointments",
+    "fees",
+    "advice on Town Meeting articles"
+   ],
+   "sources": [
+    {
+     "id": "agenda-select-board-2026-12-28"
+    }
+   ],
+   "meets": "Usually two Mondays a month, 7 pm, Town Hall and online",
+   "seats": 5
+  },
+  {
+   "id": "planning-board",
+   "name": "Planning Board",
+   "kind": "elected",
+   "power": "final",
+   "role": "Decides site plans, stormwater permits and some special permits. On zoning changes it only advises Town Meeting.",
+   "decides": [
+    "site plans",
+    "stormwater permits",
+    "some special permits",
+    "advice on zoning"
+   ],
+   "sources": [
+    {
+     "id": "agenda-planning-board-2026-12-21"
+    }
+   ],
+   "meets": "Usually two Mondays a month, 7 or 7:30 pm, Town Hall and online",
+   "seats": 5
+  },
+  {
+   "id": "zoning-board",
+   "name": "Zoning Board of Appeals",
+   "kind": "appointed",
+   "power": "final",
+   "role": "Decides exceptions to the zoning rules, one property at a time.",
+   "decides": [
+    "variances",
+    "special permits",
+    "signs"
+   ],
+   "sources": [
+    {
+     "id": "minutes-zba-2026-02-03"
+    }
+   ],
+   "meets": "When there are cases, usually on a Tuesday evening"
+  },
+  {
+   "id": "finance-committee",
+   "name": "Finance Committee",
+   "kind": "appointed",
+   "power": "advisory",
+   "role": "Studies the budget and tells Town Meeting how it would vote on anything that costs money. Its members are appointed by the Moderator.",
+   "decides": [
+    "advice on spending"
+   ],
+   "sources": [
+    {
+     "id": "agenda-fincom-2026-12-15"
+    }
+   ],
+   "meets": "First and third Tuesday of the month, 7 pm, Town Hall",
+   "reportsTo": "town-meeting"
+  },
+  {
+   "id": "fire-station-committee",
+   "name": "Fire Station Building Committee",
+   "kind": "appointed",
+   "power": "advisory",
+   "role": "Oversees the new fire station: site, design, cost and schedule. The Select Board signs the contracts.",
+   "decides": [
+    "fire station project"
+   ],
+   "sources": [
+    {
+     "id": "agenda-fsbc-2026-12-17"
+    }
+   ],
+   "meets": "Usually two Thursdays a month, 7 pm, Town Hall and online",
+   "seats": 7,
+   "reportsTo": "select-board"
+  },
+  {
+   "id": "capital-committee",
+   "name": "Capital Committee",
+   "kind": "appointed",
+   "power": "advisory",
+   "role": "Reviews requests for vehicles, buildings and equipment before Town Meeting votes on them.",
+   "decides": [
+    "advice on big purchases"
+   ],
+   "sources": [
+    {
+     "id": "minutes-capital-2026-03-24"
+    }
+   ],
+   "reportsTo": "town-meeting"
+  },
+  {
+   "id": "cpc",
+   "name": "Community Preservation Committee",
+   "kind": "appointed",
+   "power": "advisory",
+   "role": "Recommends how to use the Community Preservation tax surcharge for open space, history, housing and recreation. Town Meeting decides.",
+   "decides": [
+    "advice on Community Preservation money"
+   ],
+   "sources": [
+    {
+     "id": "minutes-cpc-2026-01-08"
+    }
+   ],
+   "reportsTo": "town-meeting"
+  },
+  {
+   "id": "conservation",
+   "name": "Conservation Commission",
+   "kind": "appointed",
+   "power": "final",
+   "role": "Decides work near wetlands and streams, and looks after town conservation land.",
+   "decides": [
+    "wetlands permits"
+   ],
+   "sources": [
+    {
+     "id": "minutes-conservation-2026-03-18"
+    }
+   ],
+   "meets": "First and third Wednesday of the month, evening"
+  },
+  {
+   "id": "school-committee",
+   "name": "Acton-Boxborough School Committee",
+   "kind": "regional",
+   "power": "final",
+   "role": "Runs the school district that Boxborough shares with Acton. It decides how the school money is spent. Each town's Town Meeting votes its own share.",
+   "decides": [
+    "school budget",
+    "school policy"
+   ],
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "quote": "The operating and capital budget appropriation is $122,593,238",
+     "page": 12
+    }
+   ]
+  }
+ ],
+ "people": [
+  {
+   "id": "r-stemple",
+   "name": "Robert Stemple",
+   "seats": [
+    {
+     "body": "select-board",
+     "role": "Chair"
+    }
+   ],
+   "sources": [
+    {
+     "id": "agenda-select-board-2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "s-anderson",
+   "name": "Samuel Anderson",
+   "seats": [
+    {
+     "body": "select-board",
+     "role": "Clerk"
+    }
+   ],
+   "sources": [
+    {
+     "id": "agenda-select-board-2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "w-fowlks",
+   "name": "Wesley Fowlks",
+   "seats": [
+    {
+     "body": "select-board",
+     "role": "Member"
+    }
+   ],
+   "sources": [
+    {
+     "id": "agenda-select-board-2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "k-hilberg",
+   "name": "Kristin Hilberg",
+   "seats": [
+    {
+     "body": "select-board",
+     "role": "Member"
+    }
+   ],
+   "sources": [
+    {
+     "id": "agenda-select-board-2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "p-sundaram",
+   "name": "Priya Sundaram",
+   "seats": [
+    {
+     "body": "select-board",
+     "role": "Member"
+    }
+   ],
+   "sources": [
+    {
+     "id": "agenda-select-board-2026-12-28"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-transfer",
+   "name": "Transfer station fees",
+   "kind": "trash",
+   "status": "under review",
+   "plain": "The Select Board may change what people pay. Stickers stay free for seniors through fiscal 2028, by an April 2026 vote.",
+   "nextStep": "Select Board talks about fees",
+   "nextDate": "2026-12-28",
+   "sources": [
+    {
+     "id": "agenda-select-board-2026-12-28",
+     "quote": "Discussion and Possible Action: Transfer Station Fees",
+     "page": 1
+    },
+    {
+     "id": "minutes-select-board-2026-04-27",
+     "quote": "not charge seniors for Transfer Station stickers for FY28",
+     "page": 3
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "id": "m-select-board-2026-12-28",
+   "body": "select-board",
+   "date": "2026-12-28",
+   "status": "upcoming",
+   "items": [
+    "Food license hearing for a new shop at 34 Massachusetts Avenue, 7:05 pm",
+    "Transfer station fees, with a possible vote",
+    "Opening the list of articles for the May 2027 Town Meeting"
+   ],
+   "sources": [
+    {
+     "id": "agenda-select-board-2026-12-28"
+    }
+   ],
+   "time": "7:00 pm",
+   "place": "Town Hall, 29 Middle Road, and online",
+   "comment": "Come in person or join online. There is a public input item early in the meeting"
+  }
+ ]
+}

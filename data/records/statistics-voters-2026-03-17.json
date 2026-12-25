@@ -1,0 +1,54 @@
+{
+ "date": "2026-03-17",
+ "source": "statistics-voters-2026-03-17",
+ "decisions": [
+  {
+   "id": "d-2026-03-17-q1",
+   "date": "2026-03-17",
+   "body": "voters",
+   "title": "Raise taxes above the usual limit to buy the fire station land",
+   "plain": "About nine in ten voters said yes.",
+   "kind": "budget",
+   "topic": "fire station",
+   "outcome": "passed",
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "statistics-voters-2026-03-17",
+     "quote": "YES 470 NO 52",
+     "page": 1
+    }
+   ],
+   "tally": {
+    "yes": 470,
+    "no": 52
+   },
+   "project": "p-firehouse",
+   "amount": 2400000
+  },
+  {
+   "id": "d-2026-03-17-q2",
+   "date": "2026-03-17",
+   "body": "voters",
+   "title": "Raise taxes above the usual limit to design the fire station",
+   "plain": "About nine in ten voters said yes.",
+   "kind": "budget",
+   "topic": "fire station",
+   "outcome": "passed",
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "statistics-voters-2026-03-17",
+     "quote": "YES 462 NO 60",
+     "page": 1
+    }
+   ],
+   "tally": {
+    "yes": 462,
+    "no": 60
+   },
+   "project": "p-firehouse",
+   "amount": 2765910
+  }
+ ]
+}

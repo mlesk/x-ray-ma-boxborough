@@ -1,0 +1,360 @@
+{
+ "date": "2026-11-16",
+ "source": "ftm-2026-minutes",
+ "decisions": [
+  {
+   "id": "d-2026-11-16-a1",
+   "date": "2026-11-16",
+   "body": "town-meeting",
+   "title": "Allow more homes per acre in the MBTA overlay",
+   "plain": "17 per acre instead of 13. One in five must be affordable instead of one in ten.",
+   "kind": "zoning",
+   "topic": "housing",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "ftm-2026-minutes",
+     "quote": "Action on the motion on Article 1: carried by a majority",
+     "page": 9
+    }
+   ],
+   "file": "Article 1",
+   "project": "p-mbta"
+  },
+  {
+   "id": "d-2026-11-16-a2",
+   "date": "2026-11-16",
+   "body": "town-meeting",
+   "title": "Pause data centers for a year",
+   "plain": "No new data center until November 16, 2027, while the Planning Board writes rules. Computer rooms that serve another business are not affected.",
+   "kind": "zoning",
+   "topic": "zoning",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "ftm-2026-minutes",
+     "quote": "Action on the motion on Article 2: carried by two-thirds",
+     "page": 12
+    }
+   ],
+   "file": "Article 2",
+   "project": "p-datacenters"
+  },
+  {
+   "id": "d-2026-11-16-a4",
+   "date": "2026-11-16",
+   "body": "town-meeting",
+   "title": "Buy the 276 Middle Road farm",
+   "plain": "Lets the town borrow up to $1.8 million for 18.5 acres and the house. Gifts and grants could lower the town's part to about $700,000.",
+   "kind": "budget",
+   "topic": "open space",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "ftm-2026-minutes",
+     "quote": "Action on the motion on Article 4: carried by two-thirds as declared by the Town Moderator",
+     "page": 24
+    }
+   ],
+   "file": "Article 4",
+   "amount": 1800000,
+   "project": "p-middle276"
+  },
+  {
+   "id": "d-2026-11-16-a5",
+   "date": "2026-11-16",
+   "body": "town-meeting",
+   "title": "Pay the costs of closing on 276 Middle Road",
+   "plain": "",
+   "kind": "budget",
+   "topic": "open space",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "ftm-2026-minutes",
+     "quote": "Action on the motion on Article 5: carried by a majority",
+     "page": 26
+    }
+   ],
+   "file": "Article 5",
+   "amount": 20000,
+   "project": "p-middle276"
+  },
+  {
+   "id": "d-2026-11-16-a7",
+   "date": "2026-11-16",
+   "body": "town-meeting",
+   "title": "Protect Hager Bridge from a beaver dam",
+   "plain": "A device that lets water through. The dam below the bridge has raised the water.",
+   "kind": "budget",
+   "topic": "roads",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "ftm-2026-minutes",
+     "quote": "Action on the motion on Article 7: carried by a majority",
+     "page": 29
+    }
+   ],
+   "file": "Article 7",
+   "amount": 25000,
+   "project": "p-hager"
+  },
+  {
+   "id": "d-2026-11-16-a8",
+   "date": "2026-11-16",
+   "body": "town-meeting",
+   "title": "Let residents use the Devens hazardous waste site",
+   "plain": "Open all year, instead of one collection day every other year.",
+   "kind": "budget",
+   "topic": "trash",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "ftm-2026-minutes",
+     "quote": "Action on the motion on Article 8: carried by a majority",
+     "page": 31
+    }
+   ],
+   "file": "Article 8",
+   "amount": 6000
+  },
+  {
+   "id": "d-2026-11-16-f4",
+   "date": "2026-11-16",
+   "body": "finance-committee",
+   "title": "Advice: buy the 276 Middle Road farm",
+   "plain": "",
+   "kind": "budget",
+   "topic": "open space",
+   "outcome": "recommended",
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "ftm-2026-minutes",
+     "quote": "The Finance Committee recommends (4-1-0)",
+     "page": 18
+    }
+   ],
+   "tally": {
+    "yes": 4,
+    "no": 1
+   },
+   "project": "p-middle276"
+  },
+  {
+   "id": "d-2026-11-16-c4",
+   "date": "2026-11-16",
+   "body": "capital-committee",
+   "title": "Advice: buy the 276 Middle Road farm",
+   "plain": "The majority said the timing was wrong, with a new fire station to pay for.",
+   "kind": "budget",
+   "topic": "open space",
+   "outcome": "not recommended",
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "ftm-2026-minutes",
+     "quote": "The Capital Committee recommends (1-3-1)",
+     "page": 19
+    }
+   ],
+   "tally": {
+    "yes": 1,
+    "no": 3,
+    "abstain": 1
+   },
+   "project": "p-middle276"
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-mbta",
+   "name": "Apartment zoning required by the state",
+   "kind": "zoning",
+   "status": "approved",
+   "plain": "Boxborough set aside an area where apartments are allowed, as the MBTA Communities law asks. In November Town Meeting raised the limit to 17 homes per acre and the affordable share to 20%. No building plan has been filed that we found.",
+   "size": "17 homes per acre",
+   "nextStep": "State review of the change",
+   "sources": [
+    {
+     "id": "ftm-2026-art1",
+     "quote": "Correct the density limit as written from 13 to 17 units per acre",
+     "page": 4
+    },
+    {
+     "id": "ftm-2026-minutes"
+    }
+   ]
+  },
+  {
+   "id": "p-datacenters",
+   "name": "Rules for data centers",
+   "kind": "zoning",
+   "status": "proposed",
+   "plain": "A one-year pause gives the Planning Board time to write rules. They would go to a Town Meeting in 2027.",
+   "nextStep": "The pause ends",
+   "nextDate": "2027-11-16",
+   "sources": [
+    {
+     "id": "ftm-2026-minutes"
+    }
+   ]
+  },
+  {
+   "id": "p-hager",
+   "name": "Hager Bridge flow control",
+   "kind": "road",
+   "status": "approved",
+   "plain": "A beaver dam below the bridge has raised the water. $25,000 pays for a device that lets it through.",
+   "size": "$25,000",
+   "nextStep": "Design",
+   "sources": [
+    {
+     "id": "ftm-2026-minutes",
+     "quote": "permanent flow control system at the Hager Bridge",
+     "page": 28
+    },
+    {
+     "id": "minutes-select-board-2026-10-14"
+    }
+   ]
+  }
+ ],
+ "pathways": [
+  {
+   "id": "w-zoning",
+   "question": "A change to the zoning rules",
+   "steps": [
+    {
+     "body": "planning-board",
+     "does": "Holds hearings and gives advice"
+    },
+    {
+     "body": "select-board",
+     "does": "Gives its own advice"
+    },
+    {
+     "body": "town-meeting",
+     "does": "Decides. Most changes need two thirds"
+    }
+   ],
+   "say": "Speak at the Planning Board hearings in winter, then vote at Town Meeting yourself. Any registered voter can.",
+   "sources": [
+    {
+     "id": "ftm-2026-minutes"
+    },
+    {
+     "id": "minutes-town-meeting-2025-10-14"
+    }
+   ]
+  },
+  {
+   "id": "w-big",
+   "question": "A big purchase that raises taxes, like the fire station",
+   "steps": [
+    {
+     "body": "finance-committee",
+     "does": "Advises"
+    },
+    {
+     "body": "town-meeting",
+     "does": "Approves the borrowing by two thirds"
+    },
+    {
+     "body": "voters",
+     "does": "Decide at the polls whether the payments may go above the usual tax limit"
+    }
+   ],
+   "say": "You vote twice: in the hall at Town Meeting, then by ballot.",
+   "sources": [
+    {
+     "id": "minutes-town-meeting-2026-03-09"
+    },
+    {
+     "id": "statistics-voters-2026-03-17"
+    }
+   ]
+  },
+  {
+   "id": "w-budget",
+   "question": "The town and school budget",
+   "steps": [
+    {
+     "body": "school-committee",
+     "does": "Votes the district budget and each town's share"
+    },
+    {
+     "body": "finance-committee",
+     "does": "Goes through every line and advises"
+    },
+    {
+     "body": "select-board",
+     "does": "Gives its advice"
+    },
+    {
+     "body": "town-meeting",
+     "does": "Votes the total and can change lines"
+    }
+   ],
+   "say": "The Finance Committee works on the budget from December to March. Its meetings are open.",
+   "sources": [
+    {
+     "id": "atm-2026-minutes"
+    },
+    {
+     "id": "agenda-fincom-2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "w-site",
+   "question": "A new building for a business",
+   "steps": [
+    {
+     "body": "planning-board",
+     "does": "Reviews the site plan"
+    },
+    {
+     "body": "zoning-board",
+     "does": "Votes too if the use needs a special permit"
+    },
+    {
+     "body": "conservation",
+     "does": "Votes too if the site is near wetlands"
+    }
+   ],
+   "say": "Neighbors can speak or write at each hearing.",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-11-17"
+    },
+    {
+     "id": "minutes-zba-2025-12-02"
+    }
+   ]
+  },
+  {
+   "id": "w-variance",
+   "question": "An addition or sign that breaks a zoning rule",
+   "steps": [
+    {
+     "body": "zoning-board",
+     "does": "Holds a hearing and votes"
+    }
+   ],
+   "say": "Neighbors can write or speak at the hearing.",
+   "sources": [
+    {
+     "id": "minutes-zba-2026-02-03"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "date": "2025-11-17",
+ "source": "minutes-planning-board-2025-11-17",
+ "decisions": [
+  {
+   "id": "d-2025-11-17-975",
+   "date": "2025-11-17",
+   "body": "planning-board",
+   "title": "Approve eight contractor units at 975 Massachusetts Avenue",
+   "plain": "Taller trees were one of the sticking points.",
+   "kind": "zoning",
+   "topic": "development",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-11-17",
+     "quote": "Roll call: Guzzardi – aye; Verner – aye; Dowdy – aye; and Markowitz – nay. Motion passed 3-1-0",
+     "page": 7
+    }
+   ],
+   "tally": {
+    "yes": 3,
+    "no": 1
+   },
+   "votes": [
+    {
+     "person": "r-guzzardi",
+     "vote": "yes"
+    },
+    {
+     "person": "r-verner",
+     "vote": "yes"
+    },
+    {
+     "person": "c-dowdy",
+     "vote": "yes"
+    },
+    {
+     "person": "c-markowitz",
+     "vote": "no"
+    }
+   ],
+   "project": "p-975"
+  }
+ ]
+}

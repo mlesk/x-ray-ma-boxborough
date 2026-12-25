@@ -1,0 +1,132 @@
+{
+ "date": "2025-10-14",
+ "source": "minutes-town-meeting-2025-10-14",
+ "decisions": [
+  {
+   "id": "d-2025-10-14-a1",
+   "date": "2025-10-14",
+   "body": "town-meeting",
+   "title": "Allow fire and police stations in every zoning district",
+   "plain": "Only for the town's own buildings, and with a site plan review. A motion to keep them out of residential areas failed first, 128 to 264.",
+   "kind": "zoning",
+   "topic": "zoning",
+   "outcome": "passed",
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-town-meeting-2025-10-14",
+     "quote": "carried by 2/3s (284 Yes and 115 No",
+     "page": 16
+    }
+   ],
+   "tally": {
+    "yes": 284,
+    "no": 115
+   },
+   "file": "Article 1",
+   "project": "p-firehouse"
+  },
+  {
+   "id": "d-2025-10-14-a2",
+   "date": "2025-10-14",
+   "body": "town-meeting",
+   "title": "Allow bigger public safety buildings in the town center",
+   "plain": "",
+   "kind": "zoning",
+   "topic": "zoning",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "minutes-town-meeting-2025-10-14",
+     "quote": "Action on the motion on Article 2: carried by the 2/3s required as declared by the Moderator",
+     "page": 18
+    }
+   ],
+   "file": "Article 2"
+  },
+  {
+   "id": "d-2025-10-15-a3",
+   "date": "2025-10-15",
+   "body": "town-meeting",
+   "title": "Ask voters if a $6 million costlier fire station is acceptable",
+   "plain": "A question to learn what voters think. It would have bound nobody.",
+   "kind": "resolution",
+   "topic": "fire station",
+   "outcome": "failed",
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-town-meeting-2025-10-14",
+     "quote": "motion failed (109 Yes, 115 No) as declared by the Moderator",
+     "page": 23
+    }
+   ],
+   "tally": {
+    "yes": 109,
+    "no": 115
+   },
+   "file": "Article 3",
+   "project": "p-firehouse"
+  },
+  {
+   "id": "d-2025-10-15-a4",
+   "date": "2025-10-15",
+   "body": "town-meeting",
+   "title": "Ask for a \"green\" fire station",
+   "plain": "A statement of opinion in favor of high energy standards.",
+   "kind": "resolution",
+   "topic": "fire station",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "minutes-town-meeting-2025-10-14",
+     "quote": "Action on the motion on Article 4: carried by a majority as declared by the Moderator",
+     "page": 26
+    }
+   ],
+   "file": "Article 4",
+   "project": "p-firehouse"
+  },
+  {
+   "id": "d-2025-10-15-a5",
+   "date": "2025-10-15",
+   "body": "town-meeting",
+   "title": "Create an area for apartments near transit",
+   "plain": "The state's MBTA Communities law requires it. The area still allowed only 13 homes per acre until a fix in November 2026.",
+   "kind": "zoning",
+   "topic": "housing",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "minutes-town-meeting-2025-10-14",
+     "quote": "Action on the motion on Article 5: carried by 2/3s as declared by the Moderator",
+     "page": 33
+    }
+   ],
+   "file": "Article 5",
+   "project": "p-mbta"
+  },
+  {
+   "id": "d-2025-10-15-a7",
+   "date": "2025-10-15",
+   "body": "town-meeting",
+   "title": "Appoint the Board of Assessors instead of electing it",
+   "plain": "",
+   "kind": "other",
+   "topic": "town government",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "minutes-town-meeting-2025-10-14",
+     "quote": "Action on the motion on Article 7: carried by a wide majority as declared by Moderator",
+     "page": 37
+    }
+   ],
+   "file": "Article 7"
+  }
+ ]
+}

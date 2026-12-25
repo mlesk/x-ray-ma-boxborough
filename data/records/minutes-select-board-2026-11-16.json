@@ -1,0 +1,35 @@
+{
+ "date": "2026-11-16",
+ "source": "minutes-select-board-2026-11-16",
+ "decisions": [
+  {
+   "id": "d-2026-11-16-a4b",
+   "date": "2026-11-16",
+   "body": "select-board",
+   "title": "Second advice vote: buy the 276 Middle Road farm",
+   "plain": "A tie, so the board gave no advice either way. Town Meeting passed it that night.",
+   "kind": "budget",
+   "topic": "open space",
+   "outcome": "failed",
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-select-board-2026-11-16",
+     "quote": "2-2-1",
+     "page": 1
+    },
+    {
+     "id": "ftm-2026-minutes",
+     "quote": "The Select Board recommends (2-2-1 – was revoted)",
+     "page": 20
+    }
+   ],
+   "tally": {
+    "yes": 2,
+    "no": 2,
+    "abstain": 1
+   },
+   "project": "p-middle276"
+  }
+ ]
+}

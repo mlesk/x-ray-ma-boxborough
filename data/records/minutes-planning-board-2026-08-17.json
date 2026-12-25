@@ -1,0 +1,38 @@
+{
+ "date": "2026-08-17",
+ "source": "minutes-planning-board-2026-08-17",
+ "projects": [
+  {
+   "id": "p-beaverbrook",
+   "name": "The Park at Beaver Brook",
+   "kind": "commercial",
+   "status": "approved",
+   "plain": "The office park by Route 495 can add up to five buildings for offices, research or light manufacturing. Altogether 248 acres, or 71% of the site, would stay open land.",
+   "address": "Beaver Brook Road",
+   "lat": 42.496914,
+   "lon": -71.542801,
+   "size": "Up to 667,500 square feet",
+   "nextStep": "Site plans for the first two buildings",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-08-17",
+     "quote": "submission simultaneously for site plan approval for Lots 600 and 700",
+     "page": 1
+    },
+    {
+     "id": "minutes-planning-board-2025-06-02",
+     "quote": "These will total up to 667,500 s.f.",
+     "page": 2
+    },
+    {
+     "id": "minutes-planning-board-2025-06-02",
+     "quote": "a total of 248 acres of land restricted for open space, or 71% of The Park",
+     "page": 2
+    },
+    {
+     "id": "minutes-planning-board-2026-01-12"
+    }
+   ]
+  }
+ ]
+}

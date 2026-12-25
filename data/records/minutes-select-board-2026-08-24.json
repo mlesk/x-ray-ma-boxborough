@@ -1,0 +1,49 @@
+{
+ "date": "2026-08-24",
+ "source": "minutes-select-board-2026-08-24",
+ "decisions": [
+  {
+   "id": "d-2026-08-24-withdraw",
+   "date": "2026-08-24",
+   "body": "select-board",
+   "title": "Drop the former owner's building plans for 984 Massachusetts Avenue",
+   "plain": "The town owns the land now and needs the lots for the fire station.",
+   "kind": "other",
+   "topic": "fire station",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "sources": [
+    {
+     "id": "minutes-select-board-2026-08-24"
+    }
+   ],
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "votes": [
+    {
+     "person": "k-hilberg",
+     "vote": "yes"
+    },
+    {
+     "person": "r-stemple",
+     "vote": "yes"
+    },
+    {
+     "person": "w-fowlks",
+     "vote": "yes"
+    },
+    {
+     "person": "p-sundaram",
+     "vote": "yes"
+    },
+    {
+     "person": "s-anderson",
+     "vote": "yes"
+    }
+   ],
+   "project": "p-firehouse"
+  }
+ ]
+}

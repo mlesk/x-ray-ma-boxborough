@@ -1,0 +1,50 @@
+{
+ "date": "2026-05-11",
+ "source": "minutes-select-board-2026-05-11",
+ "decisions": [
+  {
+   "id": "d-2026-05-11-fees",
+   "date": "2026-05-11",
+   "body": "select-board",
+   "title": "Raise building permit fees",
+   "plain": "Inspections go up to $60.",
+   "kind": "budget",
+   "topic": "fees",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "sources": [
+    {
+     "id": "minutes-select-board-2026-05-11",
+     "quote": "Chair Hilberg moved to increase the building permit fees, as amended, effective immediately. Seconded by Member Stemple. Vote: Approved 5-0-0",
+     "page": 3
+    }
+   ],
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "votes": [
+    {
+     "person": "k-hilberg",
+     "vote": "yes"
+    },
+    {
+     "person": "r-stemple",
+     "vote": "yes"
+    },
+    {
+     "person": "w-fowlks",
+     "vote": "yes"
+    },
+    {
+     "person": "p-sundaram",
+     "vote": "yes"
+    },
+    {
+     "person": "s-anderson",
+     "vote": "yes"
+    }
+   ]
+  }
+ ]
+}

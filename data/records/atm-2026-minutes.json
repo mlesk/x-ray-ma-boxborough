@@ -1,0 +1,761 @@
+{
+ "date": "2026-05-19",
+ "source": "atm-2026-minutes",
+ "decisions": [
+  {
+   "id": "d-2026-05-19-a5",
+   "date": "2026-05-19",
+   "body": "town-meeting",
+   "title": "Town budget for fiscal 2027",
+   "plain": "Up 5.5%. The schools take 57% of it.",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "quote": "Action on the motion on Article 5: carried by a majority",
+     "page": 28
+    }
+   ],
+   "file": "Article 5",
+   "amount": 31144981
+  },
+  {
+   "id": "d-2026-05-19-a7",
+   "date": "2026-05-19",
+   "body": "town-meeting",
+   "title": "Ban thin plastic checkout bags",
+   "plain": "As amended. Shops get seven months to change over.",
+   "kind": "ordinance",
+   "topic": "environment",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "quote": "Action on the motion on Article 7: carried by a majority",
+     "page": 34
+    }
+   ],
+   "file": "Article 7"
+  },
+  {
+   "id": "d-2026-05-19-a8",
+   "date": "2026-05-19",
+   "body": "town-meeting",
+   "title": "Ask the state to let Boxborough restrict certain rat poisons",
+   "plain": "The state legislature has to agree first. The rules themselves would come later.",
+   "kind": "resolution",
+   "topic": "environment",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "quote": "Action on the motion on Article 8: carried by a majority",
+     "page": 36
+    }
+   ],
+   "file": "Article 8"
+  },
+  {
+   "id": "d-2026-05-19-a9",
+   "date": "2026-05-19",
+   "body": "town-meeting",
+   "title": "Give the design review board more say over buildings",
+   "plain": "Town Meeting set it aside without voting on the rules. The Finance Committee had opposed it, 0 to 6.",
+   "kind": "zoning",
+   "topic": "zoning",
+   "outcome": "withdrawn",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "quote": "Action on the motion to pass over Article 9: carried by a majority as declared by the Moderator",
+     "page": 38
+    }
+   ],
+   "file": "Article 9"
+  },
+  {
+   "id": "d-2026-05-19-a10",
+   "date": "2026-05-19",
+   "body": "town-meeting",
+   "title": "Allow accessory apartments up to 1,000 square feet",
+   "plain": "The limit was 900.",
+   "kind": "zoning",
+   "topic": "housing",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "quote": "Action on the motion on Article 10: carried by 2/3s as declared by the Moderator",
+     "page": 40
+    }
+   ],
+   "file": "Article 10"
+  },
+  {
+   "id": "d-2026-05-19-a11",
+   "date": "2026-05-19",
+   "body": "town-meeting",
+   "title": "Require fewer parking spaces at offices and shops",
+   "plain": "For offices, one space for every 500 square feet instead of every 250.",
+   "kind": "zoning",
+   "topic": "zoning",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "quote": "Action on the motion on Article 11: carried by 2/3s as declared by the Moderator",
+     "page": 42
+    }
+   ],
+   "file": "Article 11"
+  },
+  {
+   "id": "d-2026-05-19-a12",
+   "date": "2026-05-19",
+   "body": "town-meeting",
+   "title": "Let specialty food shops serve alcohol",
+   "plain": "",
+   "kind": "zoning",
+   "topic": "business",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "quote": "Action on the motion on Article 12: carried by 2/3s as declared by the Moderator",
+     "page": 43
+    }
+   ],
+   "file": "Article 12"
+  },
+  {
+   "id": "d-2026-05-19-a25",
+   "date": "2026-05-19",
+   "body": "town-meeting",
+   "title": "Buy online permitting software",
+   "plain": "The Finance Committee opposed it, 2 to 4. Town Meeting passed it.",
+   "kind": "budget",
+   "topic": "town government",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "quote": "Action on the motion on Article 25: carried by majority",
+     "page": 59
+    }
+   ],
+   "file": "Article 25",
+   "amount": 116000
+  },
+  {
+   "id": "d-2026-05-19-scba",
+   "date": "2026-05-19",
+   "body": "town-meeting",
+   "title": "Buy breathing gear for firefighters",
+   "plain": "Passed in a group with other items nobody asked to discuss.",
+   "kind": "budget",
+   "topic": "fire",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "quote": "Action on the motion on Consent Agenda 3 (Articles 26 through 41): carried by a majority as declared by the Moderator",
+     "page": 76
+    }
+   ],
+   "amount": 400000
+  },
+  {
+   "id": "d-2026-05-19-radios",
+   "date": "2026-05-19",
+   "body": "town-meeting",
+   "title": "Buy fire department radios",
+   "plain": "Passed in a group with other items nobody asked to discuss.",
+   "kind": "budget",
+   "topic": "fire",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "quote": "Action on the motion on Consent Agenda 3 (Articles 26 through 41): carried by a majority as declared by the Moderator",
+     "page": 76
+    }
+   ],
+   "amount": 320000
+  },
+  {
+   "id": "d-2026-05-19-aeds",
+   "date": "2026-05-19",
+   "body": "town-meeting",
+   "title": "Buy defibrillators and life-saving equipment",
+   "plain": "Passed in a group with other items nobody asked to discuss.",
+   "kind": "budget",
+   "topic": "fire",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "quote": "Action on the motion on Consent Agenda 3 (Articles 26 through 41): carried by a majority as declared by the Moderator",
+     "page": 76
+    }
+   ],
+   "amount": 160000
+  },
+  {
+   "id": "d-2026-05-19-opeb",
+   "date": "2026-05-19",
+   "body": "town-meeting",
+   "title": "Save for retired employees' health care",
+   "plain": "Passed in a group with other items nobody asked to discuss.",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "quote": "Consent Agenda 2 (Articles 15, 16 and 18 through 24): carried by majority",
+     "page": 57
+    }
+   ],
+   "amount": 300000
+  },
+  {
+   "id": "d-2026-05-19-command",
+   "date": "2026-05-19",
+   "body": "town-meeting",
+   "title": "Buy a police command vehicle",
+   "plain": "Passed in a group with other items nobody asked to discuss.",
+   "kind": "budget",
+   "topic": "police",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "quote": "Action on the motion on Consent Agenda 3 (Articles 26 through 41): carried by a majority as declared by the Moderator",
+     "page": 76
+    }
+   ],
+   "amount": 64700
+  },
+  {
+   "id": "d-2026-05-19-playground",
+   "date": "2026-05-19",
+   "body": "town-meeting",
+   "title": "Improve the playground at Flerra Field",
+   "plain": "From Community Preservation funds.",
+   "kind": "budget",
+   "topic": "parks",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "quote": "Action on the motion on Consent Agenda 5 (Articles 44 through 50): carried by a majority",
+     "page": 92
+    }
+   ],
+   "amount": 300000,
+   "project": "p-flerra"
+  },
+  {
+   "id": "d-2026-05-19-roof",
+   "date": "2026-05-19",
+   "body": "town-meeting",
+   "title": "Replace the Town Hall roof",
+   "plain": "From Community Preservation funds.",
+   "kind": "budget",
+   "topic": "buildings",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "quote": "Action on the motion on Consent Agenda 5 (Articles 44 through 50): carried by a majority",
+     "page": 92
+    }
+   ],
+   "amount": 144000,
+   "project": "p-roof"
+  },
+  {
+   "id": "d-2026-05-19-rent",
+   "date": "2026-05-19",
+   "body": "town-meeting",
+   "title": "Help low-income renters",
+   "plain": "From Community Preservation funds.",
+   "kind": "budget",
+   "topic": "housing",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "quote": "Action on the motion on Consent Agenda 5 (Articles 44 through 50): carried by a majority",
+     "page": 92
+    }
+   ],
+   "amount": 69000
+  },
+  {
+   "id": "d-2026-05-19-roads",
+   "date": "2026-05-19",
+   "body": "town-meeting",
+   "title": "Borrow for road work, 2026",
+   "plain": "Passed in a group with other items nobody asked to discuss.",
+   "kind": "budget",
+   "topic": "roads",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "quote": "Action on the motion on Consent Agenda 4 (Articles 42 and 43): carried by 2/3s as declared by the Moderator",
+     "page": 79
+    }
+   ],
+   "amount": 300000
+  },
+  {
+   "id": "d-2026-05-19-fbud",
+   "date": "2026-05-19",
+   "body": "finance-committee",
+   "title": "Advice: town budget for fiscal 2027",
+   "plain": "All six backed the whole budget. On the police and public works lines the committee split 3 to 3.",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "recommended",
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "quote": "Note that votes for Police 210 and DPW 422 are not in favor. The Overall budget is recommended unanimously",
+     "page": 25
+    }
+   ],
+   "tally": {
+    "yes": 6,
+    "no": 0
+   }
+  },
+  {
+   "id": "d-2026-05-19-f25",
+   "date": "2026-05-19",
+   "body": "finance-committee",
+   "title": "Advice: buy online permitting software",
+   "plain": "Town Meeting passed it anyway.",
+   "kind": "budget",
+   "topic": "town government",
+   "outcome": "not recommended",
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "quote": "The Finance Committee does not recommend (2-4-0)",
+     "page": 58
+    }
+   ],
+   "tally": {
+    "yes": 2,
+    "no": 4
+   }
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-flerra",
+   "name": "Flerra Field playground",
+   "kind": "park",
+   "status": "approved",
+   "plain": "New equipment paid with Community Preservation money.",
+   "address": "400 Stow Road",
+   "lat": 42.472046,
+   "lon": -71.516396,
+   "size": "$300,000",
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "quote": "Action on the motion on Consent Agenda 5 (Articles 44 through 50): carried by a majority",
+     "page": 92
+    },
+    {
+     "id": "minutes-cpc-2026-06-04"
+    }
+   ]
+  },
+  {
+   "id": "p-roof",
+   "name": "Town Hall roof",
+   "kind": "building",
+   "status": "approved",
+   "plain": "A new roof paid with Community Preservation money.",
+   "address": "29 Middle Road",
+   "lat": 42.482895,
+   "lon": -71.51387,
+   "size": "$144,000",
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "quote": "Action on the motion on Consent Agenda 5 (Articles 44 through 50): carried by a majority",
+     "page": 92
+    },
+    {
+     "id": "minutes-cpc-2026-01-08"
+    }
+   ]
+  }
+ ],
+ "budget": [
+  {
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "Operating budget",
+   "category": "Acton-Boxborough schools",
+   "amount": 17734103,
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "Operating budget",
+   "category": "Police, fire and dispatch",
+   "amount": 3652021,
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "Operating budget",
+   "category": "Health insurance, pensions and other staff costs",
+   "amount": 3544998,
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "Operating budget",
+   "category": "Town offices",
+   "amount": 2244880,
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "Operating budget",
+   "category": "Public works and transfer station",
+   "amount": 1531724,
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "Operating budget",
+   "category": "Debt payments",
+   "amount": 1111921,
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "Operating budget",
+   "category": "Library and recreation",
+   "amount": 533374,
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "Operating budget",
+   "category": "Health, seniors and veterans",
+   "amount": 308495,
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "Operating budget",
+   "category": "Vocational school",
+   "amount": 156051,
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "Operating budget",
+   "category": "Reserve fund",
+   "amount": 187000,
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "Operating budget",
+   "category": "Property and liability insurance",
+   "amount": 140414,
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "year": 2027,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "Operating budget",
+   "category": "Total",
+   "amount": 31144981,
+   "total": true,
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "page": 23
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "Operating budget",
+   "category": "Acton-Boxborough schools",
+   "amount": 16824370,
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "Operating budget",
+   "category": "Police, fire and dispatch",
+   "amount": 3504394,
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "Operating budget",
+   "category": "Health insurance, pensions and other staff costs",
+   "amount": 3268221,
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "Operating budget",
+   "category": "Town offices",
+   "amount": 2224816,
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "Operating budget",
+   "category": "Public works and transfer station",
+   "amount": 1493025,
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "Operating budget",
+   "category": "Debt payments",
+   "amount": 905685,
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "Operating budget",
+   "category": "Library and recreation",
+   "amount": 526427,
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "Operating budget",
+   "category": "Health, seniors and veterans",
+   "amount": 256228,
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "Operating budget",
+   "category": "Vocational school",
+   "amount": 213577,
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "Operating budget",
+   "category": "Reserve fund",
+   "amount": 175000,
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "Operating budget",
+   "category": "Property and liability insurance",
+   "amount": 131228,
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "stage": "adopted",
+   "flow": "spending",
+   "fund": "Operating budget",
+   "category": "Total",
+   "amount": 29522971,
+   "total": true,
+   "sources": [
+    {
+     "id": "atm-2026-minutes",
+     "page": 23
+    }
+   ]
+  }
+ ]
+}

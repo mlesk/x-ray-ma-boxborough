@@ -1,0 +1,29 @@
+{
+ "date": "2026-07-09",
+ "source": "minutes-fsbc-2026-07-09",
+ "decisions": [
+  {
+   "id": "d-2026-07-09-one",
+   "date": "2026-07-09",
+   "body": "fire-station-committee",
+   "title": "Design the fire station on one floor",
+   "plain": "",
+   "kind": "other",
+   "topic": "fire station",
+   "outcome": "recommended",
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-fsbc-2026-07-09",
+     "quote": "Ms. Neyland moved to go forward with a one-story design for the fire station",
+     "page": 4
+    }
+   ],
+   "tally": {
+    "yes": 6,
+    "no": 0
+   },
+   "project": "p-firehouse"
+  }
+ ]
+}

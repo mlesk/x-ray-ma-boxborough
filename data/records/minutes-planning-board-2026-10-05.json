@@ -1,0 +1,128 @@
+{
+ "date": "2026-10-05",
+ "source": "minutes-planning-board-2026-10-05",
+ "people": [
+  {
+   "id": "r-guzzardi",
+   "name": "Richard Guzzardi",
+   "seats": [
+    {
+     "body": "planning-board",
+     "role": "Chair",
+     "until": "2029"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-10-05"
+    }
+   ]
+  },
+  {
+   "id": "c-dowdy",
+   "name": "Christopher Dowdy",
+   "seats": [
+    {
+     "body": "planning-board",
+     "role": "Clerk",
+     "until": "2028"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-10-05"
+    }
+   ]
+  },
+  {
+   "id": "g-kushner",
+   "name": "Gary Kushner",
+   "seats": [
+    {
+     "body": "planning-board",
+     "role": "Member",
+     "until": "2029"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-10-05"
+    }
+   ]
+  },
+  {
+   "id": "r-verner",
+   "name": "Rebecca Verner",
+   "seats": [
+    {
+     "body": "planning-board",
+     "role": "Member",
+     "until": "2027"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-10-05"
+    }
+   ]
+  },
+  {
+   "id": "m-white",
+   "name": "Mark White",
+   "seats": [
+    {
+     "body": "planning-board",
+     "role": "Member",
+     "until": "2028"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-10-05"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-975",
+   "name": "Contractor units at 975 Massachusetts Avenue",
+   "kind": "commercial",
+   "status": "approved",
+   "plain": "A building with eight units for contractors' storage. The builder has asked for a meeting before construction.",
+   "address": "975 Massachusetts Avenue",
+   "lat": 42.483727,
+   "lon": -71.524162,
+   "size": "8 units",
+   "nextStep": "Construction",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-10-05",
+     "quote": "975 Mass Ave has asked for a pre- construction meeting",
+     "page": 4
+    },
+    {
+     "id": "minutes-planning-board-2025-06-16",
+     "quote": "to construct an 8- unit contractor storage facility",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "id": "p-housingplan",
+   "name": "Housing production plan",
+   "kind": "plan",
+   "status": "proposed",
+   "plain": "A plan for what homes the town needs and where. The state gave $60,000 and Town Meeting added $15,000.",
+   "size": "$75,000",
+   "nextStep": "Work on the plan",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-10-05",
+     "quote": "the Town was awarded $60,000 for a Housing Production Plan",
+     "page": 4
+    }
+   ]
+  }
+ ]
+}

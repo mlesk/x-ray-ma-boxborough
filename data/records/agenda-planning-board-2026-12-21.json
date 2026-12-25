@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-21",
+ "source": "agenda-planning-board-2026-12-21",
+ "meetings": [
+  {
+   "id": "m-planning-board-2027-01-04",
+   "body": "planning-board",
+   "date": "2027-01-04",
+   "status": "upcoming",
+   "items": [
+    "Joint meeting with the Select Board: yearly report on the master plan"
+   ],
+   "sources": [
+    {
+     "id": "agenda-planning-board-2026-12-21"
+    }
+   ],
+   "place": "Town Hall, 29 Middle Road, and online"
+  },
+  {
+   "id": "m-planning-board-2027-02-01",
+   "body": "planning-board",
+   "date": "2027-02-01",
+   "status": "upcoming",
+   "items": [
+    "Hearings on zoning changes, if needed"
+   ],
+   "sources": [
+    {
+     "id": "agenda-planning-board-2026-12-21"
+    }
+   ],
+   "place": "Town Hall, 29 Middle Road, and online"
+  }
+ ]
+}

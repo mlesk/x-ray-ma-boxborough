@@ -1,0 +1,29 @@
+{
+ "date": "2026-10-22",
+ "source": "minutes-fsbc-2026-10-22",
+ "decisions": [
+  {
+   "id": "d-2026-10-22-geo",
+   "date": "2026-10-22",
+   "body": "fire-station-committee",
+   "title": "Drop underground heat pumps from the fire station",
+   "plain": "",
+   "kind": "other",
+   "topic": "fire station",
+   "outcome": "recommended",
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-fsbc-2026-10-22",
+     "quote": "discontinue further discussion regarding ground source heat pumps on this project",
+     "page": 4
+    }
+   ],
+   "tally": {
+    "yes": 7,
+    "no": 0
+   },
+   "project": "p-firehouse"
+  }
+ ]
+}

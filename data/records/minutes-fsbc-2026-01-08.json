@@ -1,0 +1,29 @@
+{
+ "date": "2026-01-08",
+ "source": "minutes-fsbc-2026-01-08",
+ "decisions": [
+  {
+   "id": "d-2026-01-08-984",
+   "date": "2026-01-08",
+   "body": "fire-station-committee",
+   "title": "Recommend 984 Massachusetts Avenue for the fire station",
+   "plain": "After 72 Stow Road failed at Town Meeting.",
+   "kind": "other",
+   "topic": "fire station",
+   "outcome": "recommended",
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-fsbc-2026-01-08",
+     "quote": "move forward to the March 9th Special Town Meeting with the 984 Mass Ave site for the new Fire Station",
+     "page": 2
+    }
+   ],
+   "tally": {
+    "yes": 7,
+    "no": 0
+   },
+   "project": "p-firehouse"
+  }
+ ]
+}

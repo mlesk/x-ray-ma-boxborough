@@ -1,0 +1,114 @@
+{
+ "date": "2026-01-12",
+ "source": "minutes-planning-board-2026-01-12",
+ "people": [
+  {
+   "id": "c-markowitz",
+   "name": "Cindy Markowitz",
+   "seats": [
+    {
+     "body": "planning-board",
+     "role": "Member until June 2026",
+     "until": "2026"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-01-12"
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "id": "d-2026-01-12-bbtime",
+   "date": "2026-01-12",
+   "body": "planning-board",
+   "title": "Give the Beaver Brook project 17.5 years to finish",
+   "plain": "The deadline is July 10, 2043. The other choice was 15 years.",
+   "kind": "zoning",
+   "topic": "development",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-01-12",
+     "quote": "Roll call: Guzzardi – aye; Verner – nay; White – aye; Dowdy – aye; and Markowitz – nay. Motion passed 3-2-0",
+     "page": 2
+    }
+   ],
+   "tally": {
+    "yes": 3,
+    "no": 2
+   },
+   "votes": [
+    {
+     "person": "r-guzzardi",
+     "vote": "yes"
+    },
+    {
+     "person": "r-verner",
+     "vote": "no"
+    },
+    {
+     "person": "m-white",
+     "vote": "yes"
+    },
+    {
+     "person": "c-dowdy",
+     "vote": "yes"
+    },
+    {
+     "person": "c-markowitz",
+     "vote": "no"
+    }
+   ],
+   "project": "p-beaverbrook"
+  },
+  {
+   "id": "d-2026-01-12-bb",
+   "date": "2026-01-12",
+   "body": "planning-board",
+   "title": "Approve the special permit for the Park at Beaver Brook",
+   "plain": "Up to five new buildings and about 94 more acres of protected land. Each building still needs its own site plan approval.",
+   "kind": "zoning",
+   "topic": "development",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2026-01-12",
+     "quote": "Roll call: Guzzardi – aye; Verner – aye; White – aye; Dowdy – aye; and Markowitz – aye. Motion passed 5-0-0",
+     "page": 2
+    }
+   ],
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "votes": [
+    {
+     "person": "r-guzzardi",
+     "vote": "yes"
+    },
+    {
+     "person": "r-verner",
+     "vote": "yes"
+    },
+    {
+     "person": "m-white",
+     "vote": "yes"
+    },
+    {
+     "person": "c-dowdy",
+     "vote": "yes"
+    },
+    {
+     "person": "c-markowitz",
+     "vote": "yes"
+    }
+   ],
+   "project": "p-beaverbrook"
+  }
+ ]
+}

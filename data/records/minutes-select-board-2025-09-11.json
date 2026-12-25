@@ -1,0 +1,47 @@
+{
+ "date": "2025-09-11",
+ "source": "minutes-select-board-2025-09-11",
+ "decisions": [
+  {
+   "id": "d-2025-09-11-camp",
+   "date": "2025-09-11",
+   "body": "select-board",
+   "title": "Write to the Planning Board in favor of the Beaver Brook project",
+   "plain": "Four members were at the meeting.",
+   "kind": "other",
+   "topic": "development",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "sources": [
+    {
+     "id": "minutes-select-board-2025-09-11",
+     "quote": "Roll Call Vote: Hilberg – aye; Anderson, aye; Sundaram – aye; Fowlks – nay; Approved: 3-1-0",
+     "page": 2
+    }
+   ],
+   "tally": {
+    "yes": 3,
+    "no": 1
+   },
+   "votes": [
+    {
+     "person": "k-hilberg",
+     "vote": "yes"
+    },
+    {
+     "person": "w-fowlks",
+     "vote": "no"
+    },
+    {
+     "person": "p-sundaram",
+     "vote": "yes"
+    },
+    {
+     "person": "s-anderson",
+     "vote": "yes"
+    }
+   ],
+   "project": "p-beaverbrook"
+  }
+ ]
+}

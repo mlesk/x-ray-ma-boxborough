@@ -1,0 +1,29 @@
+{
+ "date": "2026-10-14",
+ "source": "minutes-select-board-2026-10-14",
+ "decisions": [
+  {
+   "id": "d-2026-10-14-a4",
+   "date": "2026-10-14",
+   "body": "select-board",
+   "title": "Advice: buy the 276 Middle Road farm",
+   "plain": "Kristin Hilberg stepped out for this vote. A new vote on the night of Town Meeting was 2 to 2, with one abstaining.",
+   "kind": "budget",
+   "topic": "open space",
+   "outcome": "recommended",
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-select-board-2026-10-14",
+     "quote": "Purchase of Property at 276 Middle Road, as amended, for bonding of $1.8M. Seconded by Member Anderson. Roll Call Vote: Approved 3-1-0",
+     "page": 3
+    }
+   ],
+   "tally": {
+    "yes": 3,
+    "no": 1
+   },
+   "project": "p-middle276"
+  }
+ ]
+}

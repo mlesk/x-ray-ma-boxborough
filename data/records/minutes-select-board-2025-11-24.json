@@ -1,0 +1,50 @@
+{
+ "date": "2025-11-24",
+ "source": "minutes-select-board-2025-11-24",
+ "decisions": [
+  {
+   "id": "d-2025-11-24-rate",
+   "date": "2025-11-24",
+   "body": "select-board",
+   "title": "Keep one tax rate for homes and businesses, fiscal 2026",
+   "plain": "",
+   "kind": "budget",
+   "topic": "taxes",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "sources": [
+    {
+     "id": "minutes-select-board-2025-11-24",
+     "quote": "moved to set the FY2026 Residential Factor at 1. Seconded by Member Fowlks. Vote: Approved 5-0-0",
+     "page": 2
+    }
+   ],
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "votes": [
+    {
+     "person": "k-hilberg",
+     "vote": "yes"
+    },
+    {
+     "person": "r-stemple",
+     "vote": "yes"
+    },
+    {
+     "person": "w-fowlks",
+     "vote": "yes"
+    },
+    {
+     "person": "p-sundaram",
+     "vote": "yes"
+    },
+    {
+     "person": "s-anderson",
+     "vote": "yes"
+    }
+   ]
+  }
+ ]
+}

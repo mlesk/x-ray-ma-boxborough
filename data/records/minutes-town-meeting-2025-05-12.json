@@ -1,0 +1,174 @@
+{
+ "date": "2025-05-12",
+ "source": "minutes-town-meeting-2025-05-12",
+ "decisions": [
+  {
+   "id": "d-2025-05-12-a1-special",
+   "date": "2025-05-12",
+   "body": "town-meeting",
+   "title": "Allow town buildings in every zoning district",
+   "plain": "It needed two thirds and got less than half. The first plan for a fire station on Stow Road depended on it.",
+   "kind": "zoning",
+   "topic": "zoning",
+   "outcome": "failed",
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-town-meeting-2025-05-12",
+     "quote": "failed (did not meet the 2/3s threshold: 205 Yes, 223 No)",
+     "page": 26
+    }
+   ],
+   "tally": {
+    "yes": 205,
+    "no": 223
+   },
+   "file": "Article 1 (special)",
+   "project": "p-firehouse"
+  },
+  {
+   "id": "d-2025-05-12-a2-special",
+   "date": "2025-05-12",
+   "body": "town-meeting",
+   "title": "Pay to design a fire station at 72 Stow Road",
+   "plain": "It got 61% but needed two thirds. The committee then looked for another site.",
+   "kind": "budget",
+   "topic": "fire station",
+   "outcome": "failed",
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-town-meeting-2025-05-12",
+     "quote": "failed (did not meet the 2/3s threshold: 204 Yes, 133 No)",
+     "page": 33
+    }
+   ],
+   "tally": {
+    "yes": 204,
+    "no": 133
+   },
+   "file": "Article 2 (special)",
+   "amount": 2414313,
+   "project": "p-firehouse"
+  },
+  {
+   "id": "d-2025-05-13-a6-special",
+   "date": "2025-05-13",
+   "body": "town-meeting",
+   "title": "Take over 8.3 acres on Taylor Farm Road as conservation land",
+   "plain": "",
+   "kind": "other",
+   "topic": "open space",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "minutes-town-meeting-2025-05-12",
+     "quote": "Action on the motion on Article 6 (STM): carried by 2/3s",
+     "page": 42
+    }
+   ],
+   "file": "Article 6 (special)",
+   "amount": 4415
+  },
+  {
+   "id": "d-2025-05-13-a5",
+   "date": "2025-05-13",
+   "body": "town-meeting",
+   "title": "Town budget for fiscal 2026",
+   "plain": "The yearly operating budget for schools and town departments.",
+   "kind": "budget",
+   "topic": "budget",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "minutes-town-meeting-2025-05-12",
+     "quote": "Action on the motion on Article 5: carried by a majority",
+     "page": 62
+    }
+   ],
+   "file": "Article 5",
+   "amount": 29299232
+  },
+  {
+   "id": "d-2025-05-14-a33",
+   "date": "2025-05-14",
+   "body": "town-meeting",
+   "title": "Build a swap shed at the transfer station",
+   "plain": "A place to leave and take reusable things.",
+   "kind": "budget",
+   "topic": "trash",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "minutes-town-meeting-2025-05-12",
+     "quote": "Action on the motion on Article 33: carried by a majority",
+     "page": 109
+    }
+   ],
+   "file": "Article 33",
+   "amount": 11000
+  },
+  {
+   "id": "d-2025-05-14-a40",
+   "date": "2025-05-14",
+   "body": "town-meeting",
+   "title": "Borrow for road work, 2025",
+   "plain": "",
+   "kind": "budget",
+   "topic": "roads",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "minutes-town-meeting-2025-05-12",
+     "quote": "Action on the motion on Article 40: carried by 2/3s",
+     "page": 121
+    }
+   ],
+   "file": "Article 40",
+   "amount": 300000
+  },
+  {
+   "id": "d-2025-05-14-a42",
+   "date": "2025-05-14",
+   "body": "town-meeting",
+   "title": "Buy a fire pumper truck",
+   "plain": "",
+   "kind": "budget",
+   "topic": "fire",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "minutes-town-meeting-2025-05-12",
+     "quote": "Consent Agenda 5 (Article 42): carried by 2/3s",
+     "page": 119
+    }
+   ],
+   "file": "Article 42",
+   "amount": 1200000
+  },
+  {
+   "id": "d-2025-05-14-a47",
+   "date": "2025-05-14",
+   "body": "town-meeting",
+   "title": "Update the rules for accessory apartments",
+   "plain": "Brings the bylaw in line with the state law that allows a small second home on a lot.",
+   "kind": "zoning",
+   "topic": "housing",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "minutes-town-meeting-2025-05-12",
+     "quote": "Action on the motion on Article 47, as amended: carried by 2/3s",
+     "page": 141
+    }
+   ],
+   "file": "Article 47"
+  }
+ ]
+}

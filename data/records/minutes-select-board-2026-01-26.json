@@ -1,0 +1,50 @@
+{
+ "date": "2026-01-26",
+ "source": "minutes-select-board-2026-01-26",
+ "decisions": [
+  {
+   "id": "d-2026-01-26-assess",
+   "date": "2026-01-26",
+   "body": "select-board",
+   "title": "Give the first appointed assessors longer terms",
+   "plain": "18 months, 2.5 years and 3.5 years, instead of a year less each.",
+   "kind": "appointment",
+   "topic": "town government",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "sources": [
+    {
+     "id": "minutes-select-board-2026-01-26",
+     "quote": "Roll Call Vote: Anderson – nay; Fowlks – nay; Sundaram – aye; Stemple – aye; and Hilberg – aye; Approved 3-2-0",
+     "page": 1
+    }
+   ],
+   "tally": {
+    "yes": 3,
+    "no": 2
+   },
+   "votes": [
+    {
+     "person": "k-hilberg",
+     "vote": "yes"
+    },
+    {
+     "person": "r-stemple",
+     "vote": "yes"
+    },
+    {
+     "person": "w-fowlks",
+     "vote": "no"
+    },
+    {
+     "person": "p-sundaram",
+     "vote": "yes"
+    },
+    {
+     "person": "s-anderson",
+     "vote": "no"
+    }
+   ]
+  }
+ ]
+}

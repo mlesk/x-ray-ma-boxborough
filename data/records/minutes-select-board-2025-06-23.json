@@ -1,0 +1,50 @@
+{
+ "date": "2025-06-23",
+ "source": "minutes-select-board-2025-06-23",
+ "decisions": [
+  {
+   "id": "d-2025-06-23-abfy26",
+   "date": "2025-06-23",
+   "body": "select-board",
+   "title": "Accept a slightly lower school bill for fiscal 2026",
+   "plain": "More state money cut the town's share by about $26,000.",
+   "kind": "budget",
+   "topic": "schools",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "sources": [
+    {
+     "id": "minutes-select-board-2025-06-23",
+     "quote": "due to additional funds from the State, the School District has reduced the assessment by approximately $26,000",
+     "page": 4
+    }
+   ],
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "votes": [
+    {
+     "person": "k-hilberg",
+     "vote": "yes"
+    },
+    {
+     "person": "r-stemple",
+     "vote": "yes"
+    },
+    {
+     "person": "w-fowlks",
+     "vote": "yes"
+    },
+    {
+     "person": "p-sundaram",
+     "vote": "yes"
+    },
+    {
+     "person": "s-anderson",
+     "vote": "yes"
+    }
+   ]
+  }
+ ]
+}

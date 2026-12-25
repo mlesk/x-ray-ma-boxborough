@@ -1,0 +1,48 @@
+{
+ "date": "2026-03-09",
+ "source": "minutes-town-meeting-2026-03-09",
+ "decisions": [
+  {
+   "id": "d-2026-03-09-a1",
+   "date": "2026-03-09",
+   "body": "town-meeting",
+   "title": "Buy 984 Massachusetts Avenue for a new fire station",
+   "plain": "About 4.2 acres in three lots.",
+   "kind": "budget",
+   "topic": "fire station",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "minutes-town-meeting-2026-03-09",
+     "quote": "Action on the motion on Article 1: carried by 2/3s as declared by the Moderator",
+     "page": 9
+    }
+   ],
+   "file": "Article 1",
+   "amount": 2400000,
+   "project": "p-firehouse"
+  },
+  {
+   "id": "d-2026-03-09-a2",
+   "date": "2026-03-09",
+   "body": "town-meeting",
+   "title": "Pay for the fire station's design and bidding",
+   "plain": "",
+   "kind": "budget",
+   "topic": "fire station",
+   "outcome": "passed",
+   "voteType": "voice",
+   "sources": [
+    {
+     "id": "minutes-town-meeting-2026-03-09",
+     "quote": "Action on the motion on Article 2: carried by 2/3s as declared by the Moderator",
+     "page": 13
+    }
+   ],
+   "file": "Article 2",
+   "amount": 2765910,
+   "project": "p-firehouse"
+  }
+ ]
+}

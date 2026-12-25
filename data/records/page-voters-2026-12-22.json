@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-22",
+ "source": "page-voters-2026-12-22",
+ "decisions": [
+  {
+   "id": "d-2026-12-22-q276",
+   "date": "2026-12-22",
+   "body": "voters",
+   "title": "Raise taxes above the usual limit to buy the 276 Middle Road farm",
+   "plain": "70% said yes. 17.7% of voters took part.",
+   "kind": "budget",
+   "topic": "open space",
+   "outcome": "passed",
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "page-voters-2026-12-22",
+     "quote": "with 511 yes votes and 219 no with 17.7% voter turnout",
+     "page": 1
+    }
+   ],
+   "tally": {
+    "yes": 511,
+    "no": 219
+   },
+   "project": "p-middle276",
+   "amount": 1800000
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-middle276",
+   "name": "276 Middle Road farm",
+   "kind": "open space",
+   "status": "approved",
+   "plain": "18.5 acres with an 1866 farmhouse, next to land the town already owns. The plan is to lease it to a farmer. Before buying, the town has a 90-day period to check the property.",
+   "address": "276 Middle Road",
+   "lat": 42.488491,
+   "lon": -71.51635,
+   "size": "18.5 acres, up to $1.8 million",
+   "nextStep": "Checks on the property, then the purchase",
+   "sources": [
+    {
+     "id": "page-voters-2026-12-22",
+     "quote": "with 511 yes votes and 219 no with 17.7% voter turnout",
+     "page": 1
+    },
+    {
+     "id": "ftm-2026-art4",
+     "quote": "90 day due diligence period",
+     "page": 10
+    },
+    {
+     "id": "ftm-2026-minutes",
+     "quote": "Tax per average house $58",
+     "page": 19
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-03",
+ "source": "minutes-fsbc-2026-12-03",
+ "projects": [
+  {
+   "id": "p-firehouse",
+   "name": "New fire station",
+   "kind": "public safety",
+   "status": "under review",
+   "plain": "One floor, on land the town bought in summer 2026. The latest estimate for the whole project is $27.3 million, down from about $32 million a year earlier. Voters have paid for the land and the design, not yet for the building.",
+   "address": "984 Massachusetts Avenue",
+   "lat": 42.482796,
+   "lon": -71.524391,
+   "size": "$27.3 million estimate",
+   "nextStep": "Zoning Board hearing on the height of the tower",
+   "nextDate": "2027-01-19",
+   "sources": [
+    {
+     "id": "minutes-fsbc-2026-12-03",
+     "quote": "this leads to a total of $27.3M",
+     "page": 2
+    },
+    {
+     "id": "minutes-fsbc-2026-08-27",
+     "quote": "reduced from approximately $32M in December",
+     "page": 4
+    },
+    {
+     "id": "agenda-planning-board-2026-12-21"
+    },
+    {
+     "id": "agenda-fsbc-2026-12-17"
+    },
+    {
+     "id": "page-select-board-2026-08-03"
+    }
+   ]
+  }
+ ]
+}

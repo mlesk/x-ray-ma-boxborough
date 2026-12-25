@@ -1,0 +1,29 @@
+{
+ "date": "2025-03-20",
+ "source": "minutes-fsbc-2025-03-20",
+ "decisions": [
+  {
+   "id": "d-2025-03-20-stow",
+   "date": "2025-03-20",
+   "body": "fire-station-committee",
+   "title": "Recommend 72 Stow Road for the fire station",
+   "plain": "",
+   "kind": "other",
+   "topic": "fire station",
+   "outcome": "recommended",
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-fsbc-2025-03-20",
+     "quote": "to recommend to the Boxborough Select Board 72 Stow Road as the location for a Fire Station",
+     "page": 5
+    }
+   ],
+   "tally": {
+    "yes": 7,
+    "no": 0
+   },
+   "project": "p-firehouse"
+  }
+ ]
+}

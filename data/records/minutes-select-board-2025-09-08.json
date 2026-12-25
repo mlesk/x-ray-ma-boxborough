@@ -1,0 +1,29 @@
+{
+ "date": "2025-09-08",
+ "source": "minutes-select-board-2025-09-08",
+ "decisions": [
+  {
+   "id": "d-2025-09-08-a1",
+   "date": "2025-09-08",
+   "body": "select-board",
+   "title": "Advice: allow fire and police stations in every zoning district",
+   "plain": "",
+   "kind": "zoning",
+   "topic": "zoning",
+   "outcome": "recommended",
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-select-board-2025-09-08",
+     "quote": "Chair Hilberg moved to recommend Article 1 and its recommendation. Seconded by Member Sundaram. Vote: Approved: 4-1-0",
+     "page": 2
+    }
+   ],
+   "tally": {
+    "yes": 4,
+    "no": 1
+   },
+   "project": "p-firehouse"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "date": "2026-06-16",
+ "source": "minutes-zba-2026-06-16",
+ "people": [
+  {
+   "id": "s-mccormack",
+   "name": "Shawn McCormack",
+   "seats": [
+    {
+     "body": "zoning-board",
+     "role": "Chair"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-zba-2026-06-16"
+    }
+   ]
+  },
+  {
+   "id": "n-stuntz",
+   "name": "Nathaniel Stuntz",
+   "seats": [
+    {
+     "body": "zoning-board",
+     "role": "Clerk"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-zba-2026-06-16"
+    }
+   ]
+  }
+ ]
+}

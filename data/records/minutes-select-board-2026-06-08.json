@@ -1,0 +1,70 @@
+{
+ "date": "2026-06-08",
+ "source": "minutes-select-board-2026-06-08",
+ "decisions": [
+  {
+   "id": "d-2026-06-08-chair-a",
+   "date": "2026-06-08",
+   "body": "select-board",
+   "title": "Make Sam Anderson chair of the Select Board",
+   "plain": "The board then chose Robert Stemple, 5 to 0.",
+   "kind": "appointment",
+   "topic": "town government",
+   "outcome": "failed",
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-select-board-2026-06-08",
+     "quote": "Member Anderson accepted the nomination. Vote: Approved 2-3-0",
+     "page": 2
+    }
+   ],
+   "tally": {
+    "yes": 2,
+    "no": 3
+   }
+  },
+  {
+   "id": "d-2026-06-08-chair-s",
+   "date": "2026-06-08",
+   "body": "select-board",
+   "title": "Make Robert Stemple chair of the Select Board",
+   "plain": "",
+   "kind": "appointment",
+   "topic": "town government",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "sources": [
+    {
+     "id": "minutes-select-board-2026-06-08"
+    }
+   ],
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "votes": [
+    {
+     "person": "k-hilberg",
+     "vote": "yes"
+    },
+    {
+     "person": "r-stemple",
+     "vote": "yes"
+    },
+    {
+     "person": "w-fowlks",
+     "vote": "yes"
+    },
+    {
+     "person": "p-sundaram",
+     "vote": "yes"
+    },
+    {
+     "person": "s-anderson",
+     "vote": "yes"
+    }
+   ]
+  }
+ ]
+}

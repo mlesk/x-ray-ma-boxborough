@@ -1,0 +1,89 @@
+{
+ "date": "2025-03-17",
+ "source": "minutes-planning-board-2025-03-17",
+ "people": [
+  {
+   "id": "k-vorce",
+   "name": "Kathleen Vorce",
+   "seats": [
+    {
+     "body": "planning-board",
+     "role": "Member until May 2025",
+     "until": "2025"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-03-17"
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "id": "d-2025-03-17-codman",
+   "date": "2025-03-17",
+   "body": "planning-board",
+   "title": "Approve two warehouses at 340 Codman Hill Road",
+   "plain": "With conditions on trees, screening and colors.",
+   "kind": "zoning",
+   "topic": "development",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-03-17",
+     "quote": "Roll call: Guzzardi – aye; Markowitz - aye; Verner – aye; Vorce – aye; and White – aye. Motion passed 5-0-0",
+     "page": 12
+    }
+   ],
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "votes": [
+    {
+     "person": "r-guzzardi",
+     "vote": "yes"
+    },
+    {
+     "person": "c-markowitz",
+     "vote": "yes"
+    },
+    {
+     "person": "r-verner",
+     "vote": "yes"
+    },
+    {
+     "person": "k-vorce",
+     "vote": "yes"
+    },
+    {
+     "person": "m-white",
+     "vote": "yes"
+    }
+   ],
+   "project": "p-codman"
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-codman",
+   "name": "Two warehouses at 340 Codman Hill Road",
+   "kind": "industrial",
+   "status": "approved",
+   "plain": "Two buildings for industrial storage, reached from the side instead of from Codman Hill Road. No later news was found.",
+   "address": "340 Codman Hill Road",
+   "lat": 42.477375,
+   "lon": -71.554573,
+   "size": "2 buildings",
+   "sources": [
+    {
+     "id": "minutes-planning-board-2025-03-17",
+     "quote": "to construct 2 industrial storage buildings at 340 Codman Hill Road",
+     "page": 1
+    }
+   ]
+  }
+ ]
+}

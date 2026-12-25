@@ -1,0 +1,28 @@
+{
+ "date": "2026-01-13",
+ "source": "minutes-zba-2026-01-13",
+ "decisions": [
+  {
+   "id": "d-2026-01-13-rules",
+   "date": "2026-01-13",
+   "body": "zoning-board",
+   "title": "Rewrite the Zoning Board's own rules",
+   "plain": "",
+   "kind": "zoning",
+   "topic": "town government",
+   "outcome": "passed",
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-zba-2026-01-13",
+     "quote": "to approve the revised Rules & Regulations, as discussed",
+     "page": 3
+    }
+   ],
+   "tally": {
+    "yes": 5,
+    "no": 0
+   }
+  }
+ ]
+}

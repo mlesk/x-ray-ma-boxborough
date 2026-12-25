@@ -1,0 +1,52 @@
+{
+ "date": "2025-09-23",
+ "source": "minutes-zba-2025-09-23",
+ "decisions": [
+  {
+   "id": "d-2025-09-23-629",
+   "date": "2025-09-23",
+   "body": "zoning-board",
+   "title": "Allow a coffee shop at 629 Massachusetts Avenue",
+   "plain": "It has since applied to renew its liquor license for 2027.",
+   "kind": "zoning",
+   "topic": "business",
+   "outcome": "passed",
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-zba-2025-09-23",
+     "quote": "Mr. White moved to approve the Special Permit with the conditions as written",
+     "page": 4
+    },
+    {
+     "id": "agenda-select-board-2026-12-28"
+    }
+   ],
+   "tally": {
+    "yes": 5,
+    "no": 0
+   },
+   "project": "p-629"
+  }
+ ],
+ "projects": [
+  {
+   "id": "p-629",
+   "name": "Coffee shop at 629 Massachusetts Avenue",
+   "kind": "commercial",
+   "status": "approved",
+   "plain": "A coffee shop with a liquor license, allowed by a special permit in 2025.",
+   "address": "629 Massachusetts Avenue",
+   "lat": 42.48225,
+   "lon": -71.511047,
+   "sources": [
+    {
+     "id": "minutes-zba-2025-09-23"
+    },
+    {
+     "id": "agenda-select-board-2026-12-28"
+    }
+   ]
+  }
+ ]
+}

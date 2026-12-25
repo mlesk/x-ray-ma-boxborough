@@ -1,0 +1,29 @@
+{
+ "date": "2026-08-18",
+ "source": "minutes-water-2026-08-18",
+ "projects": [
+  {
+   "id": "p-water",
+   "name": "Littleton water line west of Route 495",
+   "kind": "utility",
+   "status": "under construction",
+   "plain": "Town water from Littleton for condominiums and businesses on the west side, with 30 new hydrants. Houses and shops are being connected.",
+   "address": "Beaver Brook Road area",
+   "size": "30 new hydrants",
+   "nextStep": "First charges on February tax bills",
+   "nextDate": "2027-02-01",
+   "sources": [
+    {
+     "id": "minutes-water-2026-08-18",
+     "quote": "the first betterment charges should appear on February tax bills",
+     "page": 2
+    },
+    {
+     "id": "minutes-water-2026-08-18",
+     "quote": "the new Littleton water main west of I-495 (30 new hydrants)",
+     "page": 1
+    }
+   ]
+  }
+ ]
+}

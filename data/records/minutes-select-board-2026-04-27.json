@@ -1,0 +1,51 @@
+{
+ "date": "2026-04-27",
+ "source": "minutes-select-board-2026-04-27",
+ "decisions": [
+  {
+   "id": "d-2026-04-27-senior27",
+   "date": "2026-04-27",
+   "body": "select-board",
+   "title": "Keep transfer station stickers free for seniors",
+   "plain": "For fiscal 2027. The same three members then voted to keep them free in fiscal 2028.",
+   "kind": "budget",
+   "topic": "trash",
+   "outcome": "passed",
+   "voteType": "rollcall",
+   "sources": [
+    {
+     "id": "minutes-select-board-2026-04-27",
+     "quote": "for FY27. Seconded by Member Sundaram. Vote: Approved 3-2-0 (Fowlks, Anderson)",
+     "page": 3
+    }
+   ],
+   "tally": {
+    "yes": 3,
+    "no": 2
+   },
+   "votes": [
+    {
+     "person": "k-hilberg",
+     "vote": "yes"
+    },
+    {
+     "person": "r-stemple",
+     "vote": "yes"
+    },
+    {
+     "person": "w-fowlks",
+     "vote": "no"
+    },
+    {
+     "person": "p-sundaram",
+     "vote": "yes"
+    },
+    {
+     "person": "s-anderson",
+     "vote": "no"
+    }
+   ],
+   "project": "p-transfer"
+  }
+ ]
+}

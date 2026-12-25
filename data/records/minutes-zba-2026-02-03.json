@@ -1,0 +1,45 @@
+{
+ "date": "2026-02-03",
+ "source": "minutes-zba-2026-02-03",
+ "people": [
+  {
+   "id": "m-barbadoro",
+   "name": "Mark Barbadoro",
+   "seats": [
+    {
+     "body": "zoning-board",
+     "role": "Chair until June 2026"
+    }
+   ],
+   "sources": [
+    {
+     "id": "minutes-zba-2026-02-03"
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "id": "d-2026-02-03-video",
+   "date": "2026-02-03",
+   "body": "zoning-board",
+   "title": "Put recordings of Zoning Board meetings online",
+   "plain": "",
+   "kind": "zoning",
+   "topic": "town government",
+   "outcome": "passed",
+   "voteType": "tally",
+   "sources": [
+    {
+     "id": "minutes-zba-2026-02-03",
+     "quote": "post all of the Board’s previously recorded meeting on the Town’s Video On Demand service",
+     "page": 2
+    }
+   ],
+   "tally": {
+    "yes": 5,
+    "no": 0
+   }
+  }
+ ]
+}
