@@ -1,0 +1,49 @@
+{
+ "version": 1,
+ "steps": [
+  {
+   "id": "minutes",
+   "use": "civicplus",
+   "args": {
+    "site": "https://www.boxborough-ma.gov",
+    "boards": {
+     "Select Board": "select-board",
+     "Planning Board": "planning-board",
+     "Zoning Board of Appeals": "zba",
+     "Fire Station Building Committee": "fsbc",
+     "Finance Committee": "fincom",
+     "Conservation Commission": "conservation",
+     "Housing Board": "housing",
+     "Water Resources Committee": "water",
+     "Economic Development Committee": "edc",
+     "Community Preservation Committee": "cpc",
+     "Town Meeting": "town-meeting",
+     "Capital Committee": "capital",
+     "Boxborough Leadership Forum": "leadership"
+    }
+   }
+  },
+  {
+   "id": "taxes",
+   "use": "ma-taxes"
+  },
+  {
+   "id": "spending",
+   "use": "ma-spending"
+  },
+  {
+   "id": "schools",
+   "use": "ma-schools",
+   "args": {
+    "district": "Acton-Boxborough"
+   },
+   "skip": [
+    "s-school-spend"
+   ]
+  },
+  {
+   "id": "home-sales",
+   "use": "ma-home-sales"
+  }
+ ]
+}

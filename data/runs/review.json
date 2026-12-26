@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-26",
+ "sources": 459,
+ "bySteps": 406,
+ "byHand": 53,
+ "candidates": [
+  {
+   "host": "www.boxborough-ma.gov",
+   "type": "budget",
+   "count": 36
+  },
+  {
+   "host": "www.boxborough-ma.gov",
+   "type": "minutes",
+   "count": 6
+  },
+  {
+   "host": "www.boxborough-ma.gov",
+   "type": "other",
+   "count": 6
+  },
+  {
+   "host": "www.boxborough-ma.gov",
+   "type": "statistics",
+   "count": 3
+  }
+ ],
+ "seriesByHand": [
+  "s-school-cost-old",
+  "s-school-bill",
+  "s-police-budget"
+ ],
+ "ownSteps": [],
+ "tokens": {
+  "minutes": 1078444,
+  "agenda": 95736,
+  "other": 47049,
+  "budget": 1952200,
+  "page": 5014,
+  "statistics": 29182
+ },
+ "trouble": []
+}
