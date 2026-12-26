@@ -5154,5 +5154,14 @@
   "title": "Annual Town Report, 2025",
   "type": "statistics",
   "date": "2025-12-31"
+ },
+ {
+  "id": "fbi-police",
+  "status": "figures",
+  "url": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/explorer/crime/crime-trend",
+  "title": "FBI Crime Data Explorer: Boxborough Police Department, 2015 to 2025",
+  "type": "statistics",
+  "note": "Copied from the FBI's data service, which has no page per town.",
+  "pages": 1
  }
 ]

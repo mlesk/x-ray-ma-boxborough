@@ -509,6 +509,20 @@
     "s-home-sales",
     "s-home-price-ytd"
    ]
+  },
+  "police-fbi": {
+   "ok": "2026-12-26",
+   "via": "built-in",
+   "learned": {
+    "agency": "MA0090900"
+   },
+   "seen": {},
+   "feeds": [
+    "s-fbi-property",
+    "s-fbi-violent",
+    "s-fbi-arrests",
+    "s-fbi-officers"
+   ]
   }
  }
 }
