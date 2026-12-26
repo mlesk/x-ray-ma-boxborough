@@ -8,15 +8,16 @@
    "url": "https://www.legacy.com/us/obituaries/name/garrett-green-obituary?id=63278289",
    "publisher": "Acton Funeral Home",
    "residence": "of Boxborough, MA",
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "inline": false
   },
   {
    "id": "o-leo-p-landry-sr",
    "name": "Leo P. Landry Sr.",
    "date": "2026-12-16",
-   "url": "https://www.legacy.com/us/obituaries/name/leo-landry-obituary?id=63232607",
+   "url": "https://www.actonfuneralhome.com/memorials/leo-p-landry-sr/5770657",
    "publisher": "Acton Funeral Home",
-   "residence": "retired to Boxboro",
+   "residence": "of Boxboro, Massachusetts",
    "checked": "2026-12-26"
   },
   {
@@ -26,7 +27,8 @@
    "url": "https://www.legacy.com/us/obituaries/name/richard-morse-obituary?id=63217456",
    "publisher": "Acton Funeral Home",
    "residence": "Boxborough, MA",
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "inline": false
   },
   {
    "id": "o-george-h-johnson-iii",
@@ -35,13 +37,14 @@
    "url": "https://www.legacy.com/us/obituaries/name/george-johnson-obituary?id=62937980",
    "publisher": "Acton Funeral Home",
    "residence": "of Boxborough, MA",
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "inline": false
   },
   {
    "id": "o-linda-tobin-larson",
    "name": "Linda (Tobin) Larson",
    "date": "2026-10-24",
-   "url": "https://www.legacy.com/us/obituaries/name/linda-larson-obituary?id=62834675",
+   "url": "https://www.actonfuneralhome.com/memorials/linda-larson-tobin/5757267/",
    "publisher": "Acton Funeral Home",
    "residence": "of Boxborough, Massachusetts",
    "checked": "2026-12-26"
@@ -62,7 +65,8 @@
    "url": "https://obits.badgerfuneral.com/karen-johnson",
    "publisher": "Badger Funeral Home",
    "residence": "moved to Boxborough 2022",
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "inline": false
   },
   {
    "id": "o-gervis-joseph-coxen",
@@ -80,7 +84,8 @@
    "url": "https://www.deefuneralhome.com/obituaries/christopher-dyson",
    "publisher": "Dee Funeral Home",
    "residence": "of Boxborough, MA",
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "inline": false
   }
  ]
 }
